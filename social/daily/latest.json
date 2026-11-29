@@ -1,33 +1,33 @@
 {
- "date": "2026-11-28",
- "category": "Real estate",
- "title": "Names for your real estate business",
- "image_url": "https://claimly.ae/social/daily/2026-11-28.jpg",
+ "date": "2026-11-29",
+ "category": "Local",
+ "title": "Names for your local business",
+ "image_url": "https://claimly.ae/social/daily/2026-11-29.jpg",
  "names": [
   {
-   "domain": "coveary.com",
-   "price": 25,
-   "was": 50
-  },
-  {
-   "domain": "homeloop.co",
+   "domain": "citypeak.co",
    "price": 20,
    "was": 40
   },
   {
-   "domain": "homemint.co",
+   "domain": "placekit.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "cityharbor.co",
    "price": 20,
    "was": 39
   },
   {
-   "domain": "homeforge.co",
+   "domain": "routeharbor.co",
    "price": 20,
    "was": 39
   },
   {
-   "domain": "landlayer.co",
-   "price": 22,
-   "was": 45
+   "domain": "primecounty.com",
+   "price": 15,
+   "was": 20
   }
  ]
 }

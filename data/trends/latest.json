@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "geos": [
   "US",
   "GB",
@@ -19,235 +19,212 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "winter storm warning",
-   "geo": "US",
-   "traffic": 60000
+   "q": "jake fraser-mcgurk",
+   "geo": "IN",
+   "traffic": 20000
   },
   {
-   "q": "what time does target open today",
-   "geo": "US",
-   "traffic": 30000
+   "q": "new zealand national cricket team vs india national cricket team",
+   "geo": "IN",
+   "traffic": 20000
   },
   {
-   "q": "what time does the macy's parade start",
-   "geo": "US",
-   "traffic": 15000
+   "q": "pakistan a vs sri lanka a",
+   "geo": "AE",
+   "traffic": 20000
   },
   {
-   "q": "النصر والحزم",
+   "q": "england vs australia",
+   "geo": "AE",
+   "traffic": 20000
+  },
+  {
+   "q": "pakistan a vs sri lanka a",
+   "geo": "SA",
+   "traffic": 20000
+  },
+  {
+   "q": "goa vs kerala blasters",
+   "geo": "IN",
+   "traffic": 10000
+  },
+  {
+   "q": "england vs australia",
    "geo": "SA",
    "traffic": 10000
   },
   {
-   "q": "ukraine russia",
-   "geo": "CA",
-   "traffic": 7500
+   "q": "wind advisory",
+   "geo": "US",
+   "traffic": 6000
   },
   {
-   "q": "rassemblement national",
+   "q": "தமிழ் நாடு",
+   "geo": "IN",
+   "traffic": 5000
+  },
+  {
+   "q": "mitchell marsh",
+   "geo": "IN",
+   "traffic": 5000
+  },
+  {
+   "q": "marine le pen",
    "geo": "FR",
    "traffic": 5000
   },
   {
-   "q": "lagos and alexandria land subsidence",
-   "geo": "NG",
+   "q": "resultados loterias caixa",
+   "geo": "BR",
    "traffic": 5000
   },
   {
-   "q": "hastings electorate",
+   "q": "pakistan a vs sri lanka a",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "nachzahlung",
+   "q": "a73",
    "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "hermès international",
+   "q": "voiture électrique",
    "geo": "FR",
    "traffic": 2000
   },
   {
-   "q": "vortex polaire",
+   "q": "échirolles",
    "geo": "FR",
    "traffic": 2000
   },
   {
-   "q": "school",
+   "q": "el niño",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "down jacket",
-   "geo": "SG",
+   "q": "simba vs orlando pirates caf preview",
+   "geo": "ZA",
    "traffic": 2000
   },
   {
-   "q": "mauricio pochettino",
-   "geo": "NG",
-   "traffic": 2000
-  },
-  {
-   "q": "吉岡希",
+   "q": "城島茂",
    "geo": "JP",
    "traffic": 2000
   },
   {
-   "q": "三山凌輝",
+   "q": "ビーチボーイズ",
    "geo": "JP",
    "traffic": 2000
   },
   {
-   "q": "car accident lawyer",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "台湾选举",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "uk immigration news",
+   "q": "tim lovejoy",
    "geo": "GB",
    "traffic": 1500
   },
   {
-   "q": "mi emirates vs desert vipers",
+   "q": "is fortnite ending",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "kelly osbourne sid wilson",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "el niño",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "eng vs aus",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "la nina",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "uae lottery winning numbers draw 261128",
    "geo": "AE",
    "traffic": 1000
   },
   {
-   "q": "اعتقال",
+   "q": "sl-a vs pks",
    "geo": "AE",
    "traffic": 1000
   },
   {
-   "q": "mi emirates vs desert vipers",
+   "q": "iran vs philippines",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "ميناء رأس عيسى",
    "geo": "SA",
    "traffic": 1000
-  },
-  {
-   "q": "gala",
-   "geo": "DE",
-   "traffic": 1000
-  },
-  {
-   "q": "fc arsenal",
-   "geo": "DE",
-   "traffic": 1000
-  },
-  {
-   "q": "djamel belmadi",
-   "geo": "FR",
-   "traffic": 1000
-  },
-  {
-   "q": "funeral",
-   "geo": "SG",
-   "traffic": 1000
-  },
-  {
-   "q": "gta 6 graphics downgrade",
-   "geo": "GB",
-   "traffic": 750
-  },
-  {
-   "q": "weather manchester",
-   "geo": "GB",
-   "traffic": 750
-  },
-  {
-   "q": "liverpool weather",
-   "geo": "GB",
-   "traffic": 750
-  },
-  {
-   "q": "wales v japan",
-   "geo": "GB",
-   "traffic": 750
   }
  ],
  "categories": [
   {
-   "category": "Real estate",
-   "score": 5000
-  },
-  {
-   "category": "Education",
-   "score": 2400
-  },
-  {
-   "category": "Travel",
-   "score": 2200
+   "category": "SaaS",
+   "score": 40000
   },
   {
    "category": "Local",
-   "score": 2000
+   "score": 1300
   },
   {
-   "category": "Legal",
-   "score": 1800
+   "category": "Creator",
+   "score": 750
   },
   {
    "category": "Finance",
-   "score": 350
+   "score": 400
+  },
+  {
+   "category": "Travel",
+   "score": 300
   },
   {
    "category": "E-commerce",
    "score": 150
-  },
-  {
-   "category": "SaaS",
-   "score": 100
   }
  ],
  "words": [
   {
-   "word": "land",
-   "category": "Real estate",
-   "score": 5000
+   "word": "team",
+   "category": "SaaS",
+   "score": 40000
   },
   {
-   "word": "desert",
+   "word": "city",
+   "category": "Local",
+   "score": 1000
+  },
+  {
+   "word": "music",
+   "category": "Creator",
+   "score": 750
+  },
+  {
+   "word": "beach",
    "category": "Travel",
-   "score": 2000
-  },
-  {
-   "word": "school",
-   "category": "Education",
-   "score": 2000
+   "score": 300
   },
   {
    "word": "weather",
    "category": "Local",
-   "score": 1500
+   "score": 300
   },
   {
-   "word": "port",
-   "category": "Local",
-   "score": 500
-  },
-  {
-   "word": "hint",
-   "category": "Education",
-   "score": 400
-  },
-  {
-   "word": "bank",
+   "word": "money",
    "category": "Finance",
-   "score": 350
-  },
-  {
-   "word": "court",
-   "category": "Legal",
-   "score": 200
-  },
-  {
-   "word": "island",
-   "category": "Travel",
-   "score": 200
+   "score": 300
   },
   {
    "word": "price",
@@ -255,13 +232,8 @@
    "score": 150
   },
   {
-   "word": "app",
-   "category": "SaaS",
-   "score": 100
-  },
-  {
-   "word": "case",
-   "category": "Legal",
+   "word": "wage",
+   "category": "Finance",
    "score": 100
   }
  ]
