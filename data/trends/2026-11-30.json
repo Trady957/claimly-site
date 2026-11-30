@@ -1,0 +1,286 @@
+{
+ "date": "2026-11-30",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "الدفاع المدني",
+   "geo": "SA",
+   "traffic": 50000
+  },
+  {
+   "q": "nifty 50",
+   "geo": "IN",
+   "traffic": 20000
+  },
+  {
+   "q": "governo",
+   "geo": "BR",
+   "traffic": 20000
+  },
+  {
+   "q": "ocbc 360 interest",
+   "geo": "SG",
+   "traffic": 10000
+  },
+  {
+   "q": "寝たきり",
+   "geo": "JP",
+   "traffic": 10000
+  },
+  {
+   "q": "days until christmas",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "lotto",
+   "geo": "DE",
+   "traffic": 5000
+  },
+  {
+   "q": "crystal jade tadm worker claims",
+   "geo": "SG",
+   "traffic": 5000
+  },
+  {
+   "q": "neo swee lin",
+   "geo": "SG",
+   "traffic": 5000
+  },
+  {
+   "q": "celtic news",
+   "geo": "GB",
+   "traffic": 3000
+  },
+  {
+   "q": "india gdp",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "vidarbha vs kerala",
+   "geo": "AE",
+   "traffic": 2000
+  },
+  {
+   "q": "محسن رضائي",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "heure creuse",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "calendrier de l'avent",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "toto",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "allowance",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "sassa festive season office closures",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "arresto",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "날씨",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "gta 6 update 1.003",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "john swinney scottish energy payment",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "louise redknapp",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "gta6 update",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "cfmeu royal commission",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "delhi vs baroda",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "district",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "marco jansen",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "السودان",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "houthis attack saudi arabia",
+   "geo": "SA",
+   "traffic": 1000
+  }
+ ],
+ "categories": [
+  {
+   "category": "Legal",
+   "score": 6350
+  },
+  {
+   "category": "Local",
+   "score": 1800
+  },
+  {
+   "category": "Green",
+   "score": 1500
+  },
+  {
+   "category": "Pets",
+   "score": 750
+  },
+  {
+   "category": "SaaS",
+   "score": 700
+  },
+  {
+   "category": "Gaming",
+   "score": 600
+  },
+  {
+   "category": "E-commerce",
+   "score": 600
+  },
+  {
+   "category": "Finance",
+   "score": 200
+  },
+  {
+   "category": "Health",
+   "score": 200
+  },
+  {
+   "category": "AI",
+   "score": 150
+  }
+ ],
+ "words": [
+  {
+   "word": "claim",
+   "category": "Legal",
+   "score": 5000
+  },
+  {
+   "word": "energy",
+   "category": "Green",
+   "score": 1500
+  },
+  {
+   "word": "district",
+   "category": "Local",
+   "score": 1000
+  },
+  {
+   "word": "rover",
+   "category": "Pets",
+   "score": 750
+  },
+  {
+   "word": "trust",
+   "category": "Legal",
+   "score": 750
+  },
+  {
+   "word": "team",
+   "category": "SaaS",
+   "score": 700
+  },
+  {
+   "word": "king",
+   "category": "Gaming",
+   "score": 600
+  },
+  {
+   "word": "law",
+   "category": "Legal",
+   "score": 600
+  },
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 600
+  },
+  {
+   "word": "deal",
+   "category": "E-commerce",
+   "score": 600
+  },
+  {
+   "word": "city",
+   "category": "Local",
+   "score": 200
+  },
+  {
+   "word": "tax",
+   "category": "Finance",
+   "score": 200
+  },
+  {
+   "word": "tennis",
+   "category": "Health",
+   "score": 200
+  },
+  {
+   "word": "data",
+   "category": "AI",
+   "score": 150
+  }
+ ]
+}
