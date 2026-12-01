@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "geos": [
   "US",
   "GB",
@@ -19,268 +19,223 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "الدفاع المدني",
-   "geo": "SA",
-   "traffic": 50000
+   "q": "tyler shough",
+   "geo": "US",
+   "traffic": 15000
   },
   {
-   "q": "nifty 50",
-   "geo": "IN",
-   "traffic": 20000
+   "q": "bayern vs hertha",
+   "geo": "CA",
+   "traffic": 7500
   },
   {
-   "q": "governo",
-   "geo": "BR",
-   "traffic": 20000
-  },
-  {
-   "q": "ocbc 360 interest",
-   "geo": "SG",
-   "traffic": 10000
-  },
-  {
-   "q": "寝たきり",
-   "geo": "JP",
-   "traffic": 10000
-  },
-  {
-   "q": "days until christmas",
+   "q": "inter vs genoa",
    "geo": "US",
    "traffic": 6000
   },
   {
-   "q": "lotto",
+   "q": "inter - genoa",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "bayern vs hertha",
+   "geo": "IN",
+   "traffic": 5000
+  },
+  {
+   "q": "michael caine",
+   "geo": "AE",
+   "traffic": 5000
+  },
+  {
+   "q": "ard live",
    "geo": "DE",
    "traffic": 5000
   },
   {
-   "q": "crystal jade tadm worker claims",
-   "geo": "SG",
+   "q": "leila bekhti",
+   "geo": "FR",
    "traffic": 5000
   },
   {
-   "q": "neo swee lin",
-   "geo": "SG",
+   "q": "inter x genoa",
+   "geo": "BR",
    "traffic": 5000
   },
   {
-   "q": "celtic news",
-   "geo": "GB",
+   "q": "bob chesney",
+   "geo": "US",
    "traffic": 3000
   },
   {
-   "q": "india gdp",
+   "q": "coventry vs ipswich town",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "huw edwards",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "edvinsson",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "seattle kraken",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "cfmeu",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "inter vs genoa",
    "geo": "IN",
    "traffic": 2000
   },
   {
-   "q": "vidarbha vs kerala",
+   "q": "bayern vs hertha",
    "geo": "AE",
    "traffic": 2000
   },
   {
-   "q": "محسن رضائي",
+   "q": "تركي بن مساعد بن سعود بن عبدالعزيز",
    "geo": "SA",
    "traffic": 2000
   },
   {
-   "q": "heure creuse",
-   "geo": "FR",
+   "q": "bayern vs hertha",
+   "geo": "SA",
    "traffic": 2000
   },
   {
-   "q": "calendrier de l'avent",
-   "geo": "FR",
+   "q": "البايرن ضد هرتا برلين",
+   "geo": "SA",
    "traffic": 2000
   },
   {
-   "q": "toto",
+   "q": "michael caine",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "allowance",
+   "q": "jason wilcox",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "inter vs genoa",
    "geo": "NG",
    "traffic": 2000
   },
   {
-   "q": "sassa festive season office closures",
+   "q": "inter vs genoa",
    "geo": "ZA",
    "traffic": 2000
   },
   {
-   "q": "arresto",
+   "q": "coventry vs ipswich town",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "秋篠宮さま",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "numancia - athletic",
    "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "날씨",
+   "q": "malika andrews",
    "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "gta 6 update 1.003",
+   "q": "kickstarter",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "grimsby vs colchester",
    "geo": "GB",
    "traffic": 1500
-  },
-  {
-   "q": "john swinney scottish energy payment",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "louise redknapp",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "gta6 update",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "cfmeu royal commission",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "delhi vs baroda",
-   "geo": "IN",
-   "traffic": 1000
-  },
-  {
-   "q": "district",
-   "geo": "IN",
-   "traffic": 1000
-  },
-  {
-   "q": "marco jansen",
-   "geo": "AE",
-   "traffic": 1000
-  },
-  {
-   "q": "السودان",
-   "geo": "SA",
-   "traffic": 1000
-  },
-  {
-   "q": "houthis attack saudi arabia",
-   "geo": "SA",
-   "traffic": 1000
   }
  ],
  "categories": [
   {
-   "category": "Legal",
-   "score": 6350
-  },
-  {
    "category": "Local",
-   "score": 1800
+   "score": 9250
   },
   {
-   "category": "Green",
+   "category": "Travel",
    "score": 1500
   },
   {
-   "category": "Pets",
-   "score": 750
-  },
-  {
-   "category": "SaaS",
-   "score": 700
-  },
-  {
-   "category": "Gaming",
-   "score": 600
-  },
-  {
-   "category": "E-commerce",
-   "score": 600
-  },
-  {
    "category": "Finance",
+   "score": 300
+  },
+  {
+   "category": "Creator",
    "score": 200
   },
   {
    "category": "Health",
    "score": 200
-  },
-  {
-   "category": "AI",
-   "score": 150
   }
  ],
  "words": [
   {
-   "word": "claim",
-   "category": "Legal",
-   "score": 5000
+   "word": "town",
+   "category": "Local",
+   "score": 7900
   },
   {
-   "word": "energy",
-   "category": "Green",
+   "word": "flight",
+   "category": "Travel",
    "score": 1500
   },
   {
-   "word": "district",
+   "word": "county",
    "category": "Local",
-   "score": 1000
-  },
-  {
-   "word": "rover",
-   "category": "Pets",
    "score": 750
-  },
-  {
-   "word": "trust",
-   "category": "Legal",
-   "score": 750
-  },
-  {
-   "word": "team",
-   "category": "SaaS",
-   "score": 700
-  },
-  {
-   "word": "king",
-   "category": "Gaming",
-   "score": 600
-  },
-  {
-   "word": "law",
-   "category": "Legal",
-   "score": 600
-  },
-  {
-   "word": "weather",
-   "category": "Local",
-   "score": 600
-  },
-  {
-   "word": "deal",
-   "category": "E-commerce",
-   "score": 600
   },
   {
    "word": "city",
    "category": "Local",
-   "score": 200
+   "score": 600
   },
   {
-   "word": "tax",
-   "category": "Finance",
-   "score": 200
-  },
-  {
-   "word": "tennis",
+   "word": "mind",
    "category": "Health",
    "score": 200
   },
   {
-   "word": "data",
-   "category": "AI",
+   "word": "stock",
+   "category": "Finance",
    "score": 150
+  },
+  {
+   "word": "market",
+   "category": "Finance",
+   "score": 150
+  },
+  {
+   "word": "scene",
+   "category": "Creator",
+   "score": 100
+  },
+  {
+   "word": "movie",
+   "category": "Creator",
+   "score": 100
   }
  ]
 }
