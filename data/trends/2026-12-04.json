@@ -1,0 +1,235 @@
+{
+ "date": "2026-12-04",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "weather",
+   "geo": "AE",
+   "traffic": 100000
+  },
+  {
+   "q": "livret de développement durable et solidaire",
+   "geo": "FR",
+   "traffic": 20000
+  },
+  {
+   "q": "seattle kraken",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "wetter kältewelle",
+   "geo": "DE",
+   "traffic": 10000
+  },
+  {
+   "q": "power outage",
+   "geo": "AU",
+   "traffic": 7500
+  },
+  {
+   "q": "la kings",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "singapore circle line train fire",
+   "geo": "SG",
+   "traffic": 5000
+  },
+  {
+   "q": "openai",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "giannis antetokounmpo",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "avengers doomsday cast",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "russian ukraine war",
+   "geo": "GB",
+   "traffic": 3000
+  },
+  {
+   "q": "rams vs chiefs",
+   "geo": "GB",
+   "traffic": 3000
+  },
+  {
+   "q": "cyberattack",
+   "geo": "GB",
+   "traffic": 3000
+  },
+  {
+   "q": "rory mcilroy",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "nepal vs italy",
+   "geo": "AE",
+   "traffic": 2000
+  },
+  {
+   "q": "الطقس",
+   "geo": "AE",
+   "traffic": 2000
+  },
+  {
+   "q": "nepal vs italy",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "tottenham vs fulham f.c. standings",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "ukraine krieg nato",
+   "geo": "DE",
+   "traffic": 2000
+  },
+  {
+   "q": "ghana vs nigeria stock market",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "trinity",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "dallas roberts",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "george karlaftis",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "lee anderson mp",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "ट्वेन्टी ट्वेन्टी",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "rams – chiefs",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "fc bayern münchen lewandowski",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "bargeld",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "spotify",
+   "geo": "FR",
+   "traffic": 1000
+  },
+  {
+   "q": "valencia fc",
+   "geo": "NG",
+   "traffic": 1000
+  }
+ ],
+ "categories": [
+  {
+   "category": "Local",
+   "score": 100800
+  },
+  {
+   "category": "Gaming",
+   "score": 6100
+  },
+  {
+   "category": "Finance",
+   "score": 4000
+  },
+  {
+   "category": "Legal",
+   "score": 300
+  },
+  {
+   "category": "Real estate",
+   "score": 200
+  },
+  {
+   "category": "SaaS",
+   "score": 200
+  }
+ ],
+ "words": [
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 100800
+  },
+  {
+   "word": "king",
+   "category": "Gaming",
+   "score": 6000
+  },
+  {
+   "word": "stock",
+   "category": "Finance",
+   "score": 2000
+  },
+  {
+   "word": "market",
+   "category": "Finance",
+   "score": 2000
+  },
+  {
+   "word": "verdict",
+   "category": "Legal",
+   "score": 300
+  },
+  {
+   "word": "ship",
+   "category": "SaaS",
+   "score": 200
+  },
+  {
+   "word": "game",
+   "category": "Gaming",
+   "score": 100
+  }
+ ]
+}

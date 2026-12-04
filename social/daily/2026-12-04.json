@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-04",
+ "category": "Local",
+ "title": "Names for your local business",
+ "image_url": "https://claimly.ae/social/daily/2026-12-04.jpg",
+ "names": [
+  {
+   "domain": "truecity.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "countybay.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "countymint.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "shipharbor.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "districtevo.co",
+   "price": 20,
+   "was": 39
+  }
+ ]
+}
