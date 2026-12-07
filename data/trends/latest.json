@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "geos": [
   "US",
   "GB",
@@ -19,204 +19,222 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "biathlon",
-   "geo": "DE",
+   "q": "weather",
+   "geo": "US",
+   "traffic": 600000
+  },
+  {
+   "q": "weather",
+   "geo": "CA",
+   "traffic": 30000
+  },
+  {
+   "q": "bangladesh national cricket team vs south africa national cricket team match scorecard",
+   "geo": "SA",
+   "traffic": 20000
+  },
+  {
+   "q": "marshals",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "found",
+   "geo": "GB",
+   "traffic": 15000
+  },
+  {
+   "q": "météo",
+   "geo": "CA",
+   "traffic": 15000
+  },
+  {
+   "q": "bangladesh vs south africa",
+   "geo": "AE",
    "traffic": 10000
   },
   {
-   "q": "who won mkr 2026",
-   "geo": "AU",
-   "traffic": 7500
+   "q": "ban vs sa",
+   "geo": "ZA",
+   "traffic": 10000
   },
   {
-   "q": "cold opening snl tonight",
+   "q": "bangladesh national cricket team vs south africa national cricket team match scorecard",
+   "geo": "ZA",
+   "traffic": 10000
+  },
+  {
+   "q": "tsla",
    "geo": "US",
    "traffic": 6000
   },
   {
-   "q": "نادي الاتحاد",
+   "q": "إيران",
    "geo": "SA",
    "traffic": 5000
   },
   {
-   "q": "laurent blanc",
-   "geo": "FR",
+   "q": "中野英雄",
+   "geo": "JP",
    "traffic": 5000
   },
   {
-   "q": "beverage container return scheme",
-   "geo": "SG",
-   "traffic": 5000
-  },
-  {
-   "q": "chuck schumer",
+   "q": "gayle king son in law",
    "geo": "US",
    "traffic": 3000
   },
   {
-   "q": "rally",
+   "q": "tsla stock",
    "geo": "US",
    "traffic": 3000
   },
   {
-   "q": "lotto max winning numbers last night",
-   "geo": "CA",
+   "q": "brisbane weather",
+   "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "gta6 metacritic",
-   "geo": "CA",
+   "q": "sa vs ban",
+   "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "max verstappen",
+   "q": "ban vs sa",
    "geo": "AE",
    "traffic": 2000
   },
   {
-   "q": "jobcenter",
+   "q": "ban vs sa",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "formel 1 news",
    "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "court",
+   "q": "vermieter",
+   "geo": "DE",
+   "traffic": 2000
+  },
+  {
+   "q": "biathlète",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "ukraine russie",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "retraite par capitalisation",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "bangladesh vs south africa",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "prison",
-   "geo": "SG",
+   "q": "sbt",
+   "geo": "BR",
    "traffic": 2000
   },
   {
-   "q": "gta 6 chapter 4 completion stats",
-   "geo": "US",
-   "traffic": 1500
+   "q": "club de regatas vasco da gama",
+   "geo": "BR",
+   "traffic": 2000
   },
   {
-   "q": "eddie hearn tyson fury sparring claims",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "mystery illness",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "crocodile attack mexico",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "احتياطي النقد الأجنبي",
-   "geo": "AE",
-   "traffic": 1000
-  },
-  {
-   "q": "الدفاع المدني السعودي",
-   "geo": "SA",
-   "traffic": 1000
-  },
-  {
-   "q": "équipe de france de football",
-   "geo": "FR",
-   "traffic": 1000
-  },
-  {
-   "q": "james bond",
-   "geo": "FR",
-   "traffic": 1000
-  },
-  {
-   "q": "小贩 中心",
-   "geo": "SG",
-   "traffic": 1000
-  },
-  {
-   "q": "kelly cheung",
-   "geo": "SG",
-   "traffic": 1000
-  },
-  {
-   "q": "south africa women's national football team",
-   "geo": "ZA",
-   "traffic": 1000
-  },
-  {
-   "q": "日村",
+   "q": "染谷 将太",
    "geo": "JP",
-   "traffic": 1000
+   "traffic": 2000
   },
   {
-   "q": "russian ukraine war",
+   "q": "猫猫",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "毛寧",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "phillip davies",
    "geo": "GB",
-   "traffic": 750
-  },
-  {
-   "q": "newcastle match today",
-   "geo": "GB",
-   "traffic": 750
-  },
-  {
-   "q": "bucks vs jazz",
-   "geo": "CA",
-   "traffic": 750
-  },
-  {
-   "q": "schumer",
-   "geo": "US",
-   "traffic": 600
+   "traffic": 1500
   }
  ],
  "categories": [
   {
-   "category": "Legal",
-   "score": 3500
+   "category": "Local",
+   "score": 635550
   },
   {
    "category": "SaaS",
-   "score": 1000
+   "score": 60600
+  },
+  {
+   "category": "Finance",
+   "score": 4600
   },
   {
    "category": "Gaming",
-   "score": 350
+   "score": 3000
   },
   {
-   "category": "AI",
+   "category": "Legal",
+   "score": 3000
+  },
+  {
+   "category": "E-commerce",
    "score": 300
   }
  ],
  "words": [
   {
-   "word": "court",
-   "category": "Legal",
-   "score": 2000
-  },
-  {
-   "word": "claim",
-   "category": "Legal",
-   "score": 1500
+   "word": "weather",
+   "category": "Local",
+   "score": 635550
   },
   {
    "word": "team",
    "category": "SaaS",
-   "score": 1000
+   "score": 60600
   },
   {
-   "word": "space",
-   "category": "AI",
-   "score": 300
+   "word": "stock",
+   "category": "Finance",
+   "score": 3800
   },
   {
    "word": "king",
    "category": "Gaming",
-   "score": 200
+   "score": 3000
   },
   {
-   "word": "game",
-   "category": "Gaming",
-   "score": 150
+   "word": "law",
+   "category": "Legal",
+   "score": 3000
+  },
+  {
+   "word": "bank",
+   "category": "Finance",
+   "score": 500
+  },
+  {
+   "word": "price",
+   "category": "E-commerce",
+   "score": 300
+  },
+  {
+   "word": "pension",
+   "category": "Finance",
+   "score": 300
   }
  ]
 }
