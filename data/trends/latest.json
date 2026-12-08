@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "geos": [
   "US",
   "GB",
@@ -19,222 +19,270 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "weather",
+   "q": "aoc senate",
    "geo": "US",
-   "traffic": 600000
+   "traffic": 60000
   },
   {
-   "q": "weather",
-   "geo": "CA",
-   "traffic": 30000
-  },
-  {
-   "q": "bangladesh national cricket team vs south africa national cricket team match scorecard",
-   "geo": "SA",
+   "q": "中田乃愛",
+   "geo": "JP",
    "traffic": 20000
   },
   {
-   "q": "marshals",
-   "geo": "US",
-   "traffic": 15000
-  },
-  {
-   "q": "found",
-   "geo": "GB",
-   "traffic": 15000
-  },
-  {
-   "q": "météo",
-   "geo": "CA",
-   "traffic": 15000
-  },
-  {
-   "q": "bangladesh vs south africa",
-   "geo": "AE",
+   "q": "novo presidente do bb",
+   "geo": "BR",
    "traffic": 10000
   },
   {
-   "q": "ban vs sa",
-   "geo": "ZA",
-   "traffic": 10000
-  },
-  {
-   "q": "bangladesh national cricket team vs south africa national cricket team match scorecard",
-   "geo": "ZA",
-   "traffic": 10000
-  },
-  {
-   "q": "tsla",
-   "geo": "US",
-   "traffic": 6000
-  },
-  {
-   "q": "إيران",
-   "geo": "SA",
+   "q": "sambad lottery",
+   "geo": "IN",
    "traffic": 5000
   },
   {
-   "q": "中野英雄",
+   "q": "weather tomorrow",
+   "geo": "SG",
+   "traffic": 5000
+  },
+  {
+   "q": "佐々木大光 怪我",
    "geo": "JP",
    "traffic": 5000
   },
   {
-   "q": "gayle king son in law",
-   "geo": "US",
+   "q": "arignar anna zoological park tiger search",
+   "geo": "GB",
    "traffic": 3000
   },
   {
-   "q": "tsla stock",
-   "geo": "US",
-   "traffic": 3000
-  },
-  {
-   "q": "brisbane weather",
+   "q": "prince harry family reconciliation comments",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "sa vs ban",
+   "q": "severe thunderstorm warning",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "ban vs sa",
-   "geo": "AE",
+   "q": "இலங்கை",
+   "geo": "IN",
    "traffic": 2000
   },
   {
-   "q": "ban vs sa",
-   "geo": "SA",
-   "traffic": 2000
-  },
-  {
-   "q": "formel 1 news",
-   "geo": "DE",
-   "traffic": 2000
-  },
-  {
-   "q": "vermieter",
-   "geo": "DE",
-   "traffic": 2000
-  },
-  {
-   "q": "biathlète",
+   "q": "catherine princesse de galles",
    "geo": "FR",
    "traffic": 2000
   },
   {
-   "q": "ukraine russie",
+   "q": "salaires fonctionnaires",
    "geo": "FR",
    "traffic": 2000
   },
   {
-   "q": "retraite par capitalisation",
+   "q": "mise a jour gta 6",
    "geo": "FR",
    "traffic": 2000
   },
   {
-   "q": "bangladesh vs south africa",
+   "q": "dbs digibank gold token singapore",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "sbt",
+   "q": "jerry yan",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "finance minister",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "african democratic congress",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "percy tau mamelodi sundowns return",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "fazenda",
    "geo": "BR",
    "traffic": 2000
   },
   {
-   "q": "club de regatas vasco da gama",
-   "geo": "BR",
-   "traffic": 2000
-  },
-  {
-   "q": "染谷 将太",
-   "geo": "JP",
-   "traffic": 2000
-  },
-  {
-   "q": "猫猫",
-   "geo": "JP",
-   "traffic": 2000
-  },
-  {
-   "q": "毛寧",
-   "geo": "JP",
-   "traffic": 2000
-  },
-  {
-   "q": "phillip davies",
-   "geo": "GB",
+   "q": "tina fey",
+   "geo": "US",
    "traffic": 1500
+  },
+  {
+   "q": "christmas music",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "theft",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "gokulam kerala vs real kashmir",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "مشروع",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "مشي",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "senny mayulu",
+   "geo": "FR",
+   "traffic": 1000
+  },
+  {
+   "q": "tan su shan",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "jacky jie cai liang",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "newjeans",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "fine",
+   "geo": "ZA",
+   "traffic": 1000
   }
  ],
  "categories": [
   {
    "category": "Local",
-   "score": 635550
-  },
-  {
-   "category": "SaaS",
-   "score": 60600
+   "score": 6400
   },
   {
    "category": "Finance",
-   "score": 4600
+   "score": 6200
   },
   {
-   "category": "Gaming",
-   "score": 3000
+   "category": "Creator",
+   "score": 2100
   },
   {
-   "category": "Legal",
-   "score": 3000
+   "category": "Crypto",
+   "score": 2000
   },
   {
-   "category": "E-commerce",
-   "score": 300
+   "category": "Real estate",
+   "score": 1600
+  },
+  {
+   "category": "Food",
+   "score": 150
+  },
+  {
+   "category": "Education",
+   "score": 150
+  },
+  {
+   "category": "AI",
+   "score": 150
   }
  ],
  "words": [
   {
    "word": "weather",
    "category": "Local",
-   "score": 635550
+   "score": 5900
   },
   {
-   "word": "team",
-   "category": "SaaS",
-   "score": 60600
+   "word": "gold",
+   "category": "Finance",
+   "score": 2000
+  },
+  {
+   "word": "token",
+   "category": "Crypto",
+   "score": 2000
+  },
+  {
+   "word": "finance",
+   "category": "Finance",
+   "score": 2000
+  },
+  {
+   "word": "music",
+   "category": "Creator",
+   "score": 1500
+  },
+  {
+   "word": "trade",
+   "category": "Finance",
+   "score": 1000
+  },
+  {
+   "word": "film",
+   "category": "Creator",
+   "score": 600
   },
   {
    "word": "stock",
    "category": "Finance",
-   "score": 3800
+   "score": 600
   },
   {
-   "word": "king",
-   "category": "Gaming",
-   "score": 3000
-  },
-  {
-   "word": "law",
-   "category": "Legal",
-   "score": 3000
-  },
-  {
-   "word": "bank",
+   "word": "market",
    "category": "Finance",
-   "score": 500
+   "score": 600
   },
   {
-   "word": "price",
-   "category": "E-commerce",
+   "word": "cove",
+   "category": "Real estate",
+   "score": 600
+  },
+  {
+   "word": "town",
+   "category": "Local",
    "score": 300
   },
   {
-   "word": "pension",
-   "category": "Finance",
-   "score": 300
+   "word": "food",
+   "category": "Food",
+   "score": 150
+  },
+  {
+   "word": "study",
+   "category": "Education",
+   "score": 150
+  },
+  {
+   "word": "data",
+   "category": "AI",
+   "score": 150
+  },
+  {
+   "word": "village",
+   "category": "Local",
+   "score": 100
+  },
+  {
+   "word": "city",
+   "category": "Local",
+   "score": 100
   }
  ]
 }
