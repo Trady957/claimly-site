@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-09",
+ "category": "Fashion",
+ "title": "Names for your fashion label",
+ "image_url": "https://claimly.ae/social/daily/2026-12-09.jpg",
+ "names": [
+  {
+   "domain": "loopchic.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "linenevo.com",
+   "price": 15,
+   "was": 25
+  },
+  {
+   "domain": "luxeswift.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "styleary.com",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "stylenest.co",
+   "price": 20,
+   "was": 40
+  }
+ ]
+}
