@@ -1,0 +1,250 @@
+{
+ "date": "2026-12-10",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "bangladesh vs south africa",
+   "geo": "AE",
+   "traffic": 20000
+  },
+  {
+   "q": "umass amherst",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "luigi mangione double jeopardy",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "why is the market down today",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "omonoia vs celtic",
+   "geo": "GB",
+   "traffic": 15000
+  },
+  {
+   "q": "ban vs sa",
+   "geo": "IN",
+   "traffic": 10000
+  },
+  {
+   "q": "نادي ليفربول",
+   "geo": "SA",
+   "traffic": 10000
+  },
+  {
+   "q": "changi airport passenger data stolen",
+   "geo": "SG",
+   "traffic": 10000
+  },
+  {
+   "q": "eamonn holmes",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "宝くじ 当選番号 ロト6",
+   "geo": "JP",
+   "traffic": 5000
+  },
+  {
+   "q": "disneyland tickets",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "marseille vs celta",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "how to train your dragon 2 live action",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "cybersecurity tips against ai threats",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "dax index",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "बांगलादेश बनाम दक्षिण अफ्रीका",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "غزل المحلة ضد الأهلي",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "طرابزون سبور ضد يابلونك",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "الدرعية ضد ألفيحاء",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "anderlecht – hoffenheim",
+   "geo": "DE",
+   "traffic": 2000
+  },
+  {
+   "q": "bangladesh vs south africa",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "theft",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "2027 two-room flexi flat supply",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "aeroporto internacional de viracopos",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "streaming",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "reese witherspoon",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "leonardo jardim",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "橋本帆乃香",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "jonathan wheatley",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "usmint",
+   "geo": "US",
+   "traffic": 1500
+  }
+ ],
+ "categories": [
+  {
+   "category": "Finance",
+   "score": 15100
+  },
+  {
+   "category": "AI",
+   "score": 10000
+  },
+  {
+   "category": "Local",
+   "score": 1150
+  },
+  {
+   "category": "Gaming",
+   "score": 1000
+  },
+  {
+   "category": "Real estate",
+   "score": 750
+  },
+  {
+   "category": "Health",
+   "score": 150
+  }
+ ],
+ "words": [
+  {
+   "word": "market",
+   "category": "Finance",
+   "score": 15000
+  },
+  {
+   "word": "data",
+   "category": "AI",
+   "score": 10000
+  },
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 1050
+  },
+  {
+   "word": "home",
+   "category": "Real estate",
+   "score": 750
+  },
+  {
+   "word": "cup",
+   "category": "Gaming",
+   "score": 500
+  },
+  {
+   "word": "league",
+   "category": "Gaming",
+   "score": 300
+  },
+  {
+   "word": "boss",
+   "category": "Gaming",
+   "score": 200
+  },
+  {
+   "word": "life",
+   "category": "Health",
+   "score": 150
+  },
+  {
+   "word": "pension",
+   "category": "Finance",
+   "score": 100
+  },
+  {
+   "word": "city",
+   "category": "Local",
+   "score": 100
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "geos": [
   "US",
   "GB",
@@ -19,246 +19,232 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "andrew tate",
+   "q": "bangladesh vs south africa",
+   "geo": "AE",
+   "traffic": 20000
+  },
+  {
+   "q": "umass amherst",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "luigi mangione double jeopardy",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "why is the market down today",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "omonoia vs celtic",
    "geo": "GB",
    "traffic": 15000
   },
   {
-   "q": "premier league kmi panel round 12",
-   "geo": "NG",
+   "q": "ban vs sa",
+   "geo": "IN",
    "traffic": 10000
   },
   {
-   "q": "nagaland lottery result",
+   "q": "نادي ليفربول",
+   "geo": "SA",
+   "traffic": 10000
+  },
+  {
+   "q": "changi airport passenger data stolen",
+   "geo": "SG",
+   "traffic": 10000
+  },
+  {
+   "q": "eamonn holmes",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "宝くじ 当選番号 ロト6",
+   "geo": "JP",
+   "traffic": 5000
+  },
+  {
+   "q": "disneyland tickets",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "marseille vs celta",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "how to train your dragon 2 live action",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "cybersecurity tips against ai threats",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "dax index",
    "geo": "IN",
-   "traffic": 5000
-  },
-  {
-   "q": "hauptrunde handball em frauen",
-   "geo": "DE",
-   "traffic": 5000
-  },
-  {
-   "q": "hougang oyster omelette & fried kway teow",
-   "geo": "SG",
-   "traffic": 5000
-  },
-  {
-   "q": "matt brock",
-   "geo": "US",
-   "traffic": 3000
-  },
-  {
-   "q": "gme",
-   "geo": "US",
-   "traffic": 3000
-  },
-  {
-   "q": "perth weather",
-   "geo": "AU",
-   "traffic": 3000
-  },
-  {
-   "q": "arsenal vs real madrid",
-   "geo": "AU",
-   "traffic": 3000
-  },
-  {
-   "q": "yemen",
-   "geo": "AE",
    "traffic": 2000
   },
   {
-   "q": "konrad laimer",
+   "q": "बांगलादेश बनाम दक्षिण अफ्रीका",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "غزل المحلة ضد الأهلي",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "طرابزون سبور ضد يابلونك",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "الدرعية ضد ألفيحاء",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "anderlecht – hoffenheim",
    "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "obernzell",
-   "geo": "DE",
-   "traffic": 2000
-  },
-  {
-   "q": "emmanuel-philibert de savoie",
-   "geo": "FR",
-   "traffic": 2000
-  },
-  {
-   "q": "michel-édouard leclerc",
-   "geo": "FR",
-   "traffic": 2000
-  },
-  {
-   "q": "volkswagen",
-   "geo": "FR",
-   "traffic": 2000
-  },
-  {
-   "q": "pest",
+   "q": "bangladesh vs south africa",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "madlanga commission intruder",
-   "geo": "ZA",
+   "q": "theft",
+   "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "あさ いち",
+   "q": "2027 two-room flexi flat supply",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "aeroporto internacional de viracopos",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "streaming",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "reese witherspoon",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "leonardo jardim",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "橋本帆乃香",
    "geo": "JP",
    "traffic": 2000
   },
   {
-   "q": "andrew tate",
+   "q": "jonathan wheatley",
    "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "epstein files",
+   "q": "usmint",
    "geo": "US",
    "traffic": 1500
-  },
-  {
-   "q": "musk confirms gates shorting tesla",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "ua875",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "omaha weather",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "russia ukraine war",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "tiktok",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "james vince",
-   "geo": "IN",
-   "traffic": 1000
-  },
-  {
-   "q": "odisha fc vs fc goa standings",
-   "geo": "AE",
-   "traffic": 1000
-  },
-  {
-   "q": "weißes reh malsch",
-   "geo": "DE",
-   "traffic": 1000
-  },
-  {
-   "q": "taganrog",
-   "geo": "FR",
-   "traffic": 1000
-  },
-  {
-   "q": "george lucas",
-   "geo": "FR",
-   "traffic": 1000
   }
  ],
  "categories": [
   {
-   "category": "Gaming",
-   "score": 10100
+   "category": "Finance",
+   "score": 15100
+  },
+  {
+   "category": "AI",
+   "score": 10000
   },
   {
    "category": "Local",
-   "score": 5700
+   "score": 1150
+  },
+  {
+   "category": "Gaming",
+   "score": 1000
   },
   {
    "category": "Real estate",
-   "score": 4450
-  },
-  {
-   "category": "Green",
    "score": 750
   },
   {
-   "category": "Travel",
-   "score": 650
-  },
-  {
-   "category": "E-commerce",
-   "score": 500
-  },
-  {
-   "category": "Finance",
-   "score": 200
+   "category": "Health",
+   "score": 150
   }
  ],
  "words": [
   {
-   "word": "league",
-   "category": "Gaming",
-   "score": 10100
+   "word": "market",
+   "category": "Finance",
+   "score": 15000
+  },
+  {
+   "word": "data",
+   "category": "AI",
+   "score": 10000
   },
   {
    "word": "weather",
    "category": "Local",
-   "score": 4800
+   "score": 1050
   },
   {
-   "word": "terra",
+   "word": "home",
    "category": "Real estate",
-   "score": 1000
-  },
-  {
-   "word": "solar",
-   "category": "Green",
    "score": 750
   },
   {
-   "word": "near",
-   "category": "Local",
-   "score": 600
-  },
-  {
-   "word": "price",
-   "category": "E-commerce",
+   "word": "cup",
+   "category": "Gaming",
    "score": 500
   },
   {
-   "word": "road",
-   "category": "Travel",
-   "score": 500
-  },
-  {
-   "word": "plot",
-   "category": "Real estate",
+   "word": "league",
+   "category": "Gaming",
    "score": 300
   },
   {
-   "word": "street",
-   "category": "Local",
-   "score": 300
-  },
-  {
-   "word": "bank",
-   "category": "Finance",
+   "word": "boss",
+   "category": "Gaming",
    "score": 200
   },
   {
-   "word": "tour",
-   "category": "Travel",
+   "word": "life",
+   "category": "Health",
    "score": 150
   },
   {
-   "word": "mortgage",
-   "category": "Real estate",
-   "score": 150
+   "word": "pension",
+   "category": "Finance",
+   "score": 100
+  },
+  {
+   "word": "city",
+   "category": "Local",
+   "score": 100
   }
  ]
 }
