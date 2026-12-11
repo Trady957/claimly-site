@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "geos": [
   "US",
   "GB",
@@ -19,231 +19,273 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "bangladesh vs south africa",
-   "geo": "AE",
+   "q": "hsv – schalke",
+   "geo": "DE",
    "traffic": 20000
   },
   {
-   "q": "umass amherst",
+   "q": "silver alert",
    "geo": "US",
    "traffic": 15000
   },
   {
-   "q": "luigi mangione double jeopardy",
-   "geo": "US",
-   "traffic": 15000
-  },
-  {
-   "q": "why is the market down today",
-   "geo": "US",
-   "traffic": 15000
-  },
-  {
-   "q": "omonoia vs celtic",
-   "geo": "GB",
-   "traffic": 15000
-  },
-  {
-   "q": "ban vs sa",
+   "q": "mi emirates vs sharjah warriors standings",
    "geo": "IN",
    "traffic": 10000
   },
   {
-   "q": "نادي ليفربول",
-   "geo": "SA",
-   "traffic": 10000
-  },
-  {
-   "q": "changi airport passenger data stolen",
+   "q": "weather tomorrow",
    "geo": "SG",
    "traffic": 10000
   },
   {
-   "q": "eamonn holmes",
+   "q": "scams targeting cpf savings",
+   "geo": "SG",
+   "traffic": 10000
+  },
+  {
+   "q": "ドラマ lost10",
+   "geo": "JP",
+   "traffic": 10000
+  },
+  {
+   "q": "pamela anderson",
    "geo": "US",
    "traffic": 6000
   },
   {
-   "q": "宝くじ 当選番号 ロト6",
-   "geo": "JP",
+   "q": "netflix stock",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "الاهلي",
+   "geo": "SA",
    "traffic": 5000
   },
   {
-   "q": "disneyland tickets",
+   "q": "havan",
+   "geo": "BR",
+   "traffic": 5000
+  },
+  {
+   "q": "snow storm weather forecast",
    "geo": "US",
    "traffic": 3000
   },
   {
-   "q": "marseille vs celta",
+   "q": "wisconsin volleyball",
    "geo": "US",
    "traffic": 3000
   },
   {
-   "q": "how to train your dragon 2 live action",
+   "q": "netflix world cup",
    "geo": "US",
    "traffic": 3000
   },
   {
-   "q": "cybersecurity tips against ai threats",
-   "geo": "US",
+   "q": "the traitors trailer",
+   "geo": "GB",
    "traffic": 3000
   },
   {
-   "q": "dax index",
+   "q": "nova scotia school closures today",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "sbs world news",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "australia heatwave temperatures mid 40s",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "al kholood vs al hilal sfc standings",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "as nancy lorraine – clermont",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "carte d'invalidité",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "working parent",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "al kholood vs al hilal sfc standings",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "al-ittihad vs al-ahli",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "roelf meyer",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "al-ittihad vs al-ahli",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "ashley st clair",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "ryan reynolds",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "brandon mcmullen",
    "geo": "IN",
-   "traffic": 2000
+   "traffic": 1000
   },
   {
-   "q": "बांगलादेश बनाम दक्षिण अफ्रीका",
-   "geo": "IN",
-   "traffic": 2000
-  },
-  {
-   "q": "غزل المحلة ضد الأهلي",
-   "geo": "SA",
-   "traffic": 2000
-  },
-  {
-   "q": "طرابزون سبور ضد يابلونك",
-   "geo": "SA",
-   "traffic": 2000
-  },
-  {
-   "q": "الدرعية ضد ألفيحاء",
-   "geo": "SA",
-   "traffic": 2000
-  },
-  {
-   "q": "anderlecht – hoffenheim",
+   "q": "die bergretter staffel 19",
    "geo": "DE",
-   "traffic": 2000
+   "traffic": 1000
   },
   {
-   "q": "bangladesh vs south africa",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "theft",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "2027 two-room flexi flat supply",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "aeroporto internacional de viracopos",
-   "geo": "BR",
-   "traffic": 2000
-  },
-  {
-   "q": "streaming",
-   "geo": "BR",
-   "traffic": 2000
-  },
-  {
-   "q": "reese witherspoon",
-   "geo": "BR",
-   "traffic": 2000
-  },
-  {
-   "q": "leonardo jardim",
-   "geo": "BR",
-   "traffic": 2000
-  },
-  {
-   "q": "橋本帆乃香",
-   "geo": "JP",
-   "traffic": 2000
-  },
-  {
-   "q": "jonathan wheatley",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "usmint",
-   "geo": "US",
-   "traffic": 1500
+   "q": "guingamp – dijon",
+   "geo": "FR",
+   "traffic": 1000
   }
  ],
  "categories": [
   {
    "category": "Finance",
-   "score": 15100
-  },
-  {
-   "category": "AI",
-   "score": 10000
+   "score": 32400
   },
   {
    "category": "Local",
-   "score": 1150
+   "score": 13200
   },
   {
    "category": "Gaming",
-   "score": 1000
+   "score": 3750
   },
   {
-   "category": "Real estate",
+   "category": "Education",
+   "score": 3000
+  },
+  {
+   "category": "Green",
    "score": 750
   },
   {
+   "category": "E-commerce",
+   "score": 400
+  },
+  {
+   "category": "Legal",
+   "score": 100
+  },
+  {
+   "category": "Real estate",
+   "score": 100
+  },
+  {
    "category": "Health",
-   "score": 150
+   "score": 100
   }
  ],
  "words": [
   {
-   "word": "market",
+   "word": "silver",
    "category": "Finance",
    "score": 15000
   },
   {
-   "word": "data",
-   "category": "AI",
+   "word": "weather",
+   "category": "Local",
+   "score": 13000
+  },
+  {
+   "word": "savings",
+   "category": "Finance",
    "score": 10000
   },
   {
-   "word": "weather",
-   "category": "Local",
-   "score": 1050
-  },
-  {
-   "word": "home",
-   "category": "Real estate",
-   "score": 750
+   "word": "stock",
+   "category": "Finance",
+   "score": 6600
   },
   {
    "word": "cup",
    "category": "Gaming",
-   "score": 500
+   "score": 3150
   },
   {
-   "word": "league",
-   "category": "Gaming",
-   "score": 300
+   "word": "school",
+   "category": "Education",
+   "score": 3000
+  },
+  {
+   "word": "ocean",
+   "category": "Green",
+   "score": 750
+  },
+  {
+   "word": "money",
+   "category": "Finance",
+   "score": 500
   },
   {
    "word": "boss",
    "category": "Gaming",
+   "score": 400
+  },
+  {
+   "word": "store",
+   "category": "E-commerce",
+   "score": 300
+  },
+  {
+   "word": "market",
+   "category": "Finance",
+   "score": 300
+  },
+  {
+   "word": "rain",
+   "category": "Local",
    "score": 200
   },
   {
-   "word": "life",
-   "category": "Health",
-   "score": 150
+   "word": "game",
+   "category": "Gaming",
+   "score": 200
   },
   {
-   "word": "pension",
-   "category": "Finance",
+   "word": "law",
+   "category": "Legal",
    "score": 100
   },
   {
-   "word": "city",
-   "category": "Local",
+   "word": "order",
+   "category": "E-commerce",
+   "score": 100
+  },
+  {
+   "word": "fitness",
+   "category": "Health",
    "score": 100
   }
  ]
