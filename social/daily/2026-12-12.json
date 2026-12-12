@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-12",
+ "category": "Local",
+ "title": "Names for your local business",
+ "image_url": "https://claimly.ae/social/daily/2026-12-12.jpg",
+ "names": [
+  {
+   "domain": "neonear.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "townowl.co",
+   "price": 22,
+   "was": 45
+  },
+  {
+   "domain": "citynest.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "citysync.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "zoneora.com",
+   "price": 18,
+   "was": 35
+  }
+ ]
+}
