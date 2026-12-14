@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "geos": [
   "US",
   "GB",
@@ -19,222 +19,226 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "russian",
+   "q": "who killed jonbenet",
    "geo": "US",
    "traffic": 60000
   },
   {
-   "q": "arsenal f.c. vs afc bournemouth standings",
-   "geo": "IN",
+   "q": "salário mínimo",
+   "geo": "BR",
    "traffic": 20000
   },
   {
-   "q": "bangladesh vs south africa",
-   "geo": "AE",
-   "traffic": 20000
+   "q": "the hunt for gollum",
+   "geo": "US",
+   "traffic": 15000
   },
   {
-   "q": "bangladesh vs south africa",
+   "q": "usc trojans men's basketball vs texas tech red raiders men's basketball",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "crystal palace f.c. vs manchester united f.c.",
+   "geo": "SG",
+   "traffic": 10000
+  },
+  {
+   "q": "الأهلي ضد بترول أسيوط",
    "geo": "SA",
-   "traffic": 20000
-  },
-  {
-   "q": "ban vs sa",
-   "geo": "ZA",
-   "traffic": 20000
-  },
-  {
-   "q": "arsenal vs bournemouth",
-   "geo": "AU",
-   "traffic": 7500
-  },
-  {
-   "q": "nathan lyon test squad omission",
-   "geo": "AU",
-   "traffic": 7500
-  },
-  {
-   "q": "bayern munich",
-   "geo": "US",
-   "traffic": 6000
-  },
-  {
-   "q": "bundesliga",
-   "geo": "US",
-   "traffic": 6000
-  },
-  {
-   "q": "sophie cunningham",
-   "geo": "US",
-   "traffic": 6000
-  },
-  {
-   "q": "shadab khan",
-   "geo": "IN",
    "traffic": 5000
   },
   {
-   "q": "arsenal f.c. vs afc bournemouth standings",
+   "q": "5g",
+   "geo": "DE",
+   "traffic": 5000
+  },
+  {
+   "q": "south africa fuel price drop",
+   "geo": "ZA",
+   "traffic": 5000
+  },
+  {
+   "q": "ticketmaster",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "dax",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "trump administration green card proposal",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "pennsylvania lottery",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "mayor of kingstown",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "besiktas",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "teslarati",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "the hunt for gollum",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "police",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "cheese",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "li auto l8 suv",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "who killed jonbenét",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "finn allen",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "atalanta vs genoa",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "الأهلي ضد بترول أسيوط",
    "geo": "AE",
-   "traffic": 5000
+   "traffic": 1000
   },
   {
-   "q": "coventry vs aston villa",
-   "geo": "NG",
-   "traffic": 5000
+   "q": "emirates",
+   "geo": "AE",
+   "traffic": 1000
   },
   {
-   "q": "国立競技場",
-   "geo": "JP",
-   "traffic": 5000
+   "q": "the emirates group",
+   "geo": "AE",
+   "traffic": 1000
   },
   {
-   "q": "dan crenshaw",
-   "geo": "US",
-   "traffic": 3000
+   "q": "الأهرام ضد البنك الاهلي",
+   "geo": "SA",
+   "traffic": 1000
   },
   {
-   "q": "ban vs sa",
-   "geo": "GB",
-   "traffic": 3000
+   "q": "meilleur joueur du monde world rugby",
+   "geo": "FR",
+   "traffic": 1000
   },
   {
-   "q": "newfoundland winter storm",
-   "geo": "CA",
-   "traffic": 3000
+   "q": "lisnard sondage présidentielle 2027",
+   "geo": "FR",
+   "traffic": 1000
   },
   {
-   "q": "russian",
-   "geo": "CA",
-   "traffic": 3000
+   "q": "arrest",
+   "geo": "SG",
+   "traffic": 1000
   },
   {
-   "q": "sunderland vs nottm forest",
-   "geo": "AU",
-   "traffic": 3000
-  },
-  {
-   "q": "lee majors",
-   "geo": "AU",
-   "traffic": 3000
-  },
-  {
-   "q": "samaleswari sc vs shillong lajong standings",
-   "geo": "IN",
-   "traffic": 2000
-  },
-  {
-   "q": "hoffenheim vs bayern",
-   "geo": "NG",
-   "traffic": 2000
-  },
-  {
-   "q": "hoffenheim vs bayern",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "キン肉マン",
-   "geo": "JP",
-   "traffic": 2000
-  },
-  {
-   "q": "bangladesh vs south africa",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "elliotte friedman",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "hoffenheim vs bayern",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "brighton vs everton",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "atlético vs valencia",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "rrb ntpc city intimation slip 2026",
-   "geo": "IN",
+   "q": "youlin chen",
+   "geo": "SG",
    "traffic": 1000
   }
  ],
  "categories": [
   {
-   "category": "Local",
-   "score": 1900
-  },
-  {
-   "category": "SaaS",
-   "score": 1400
-  },
-  {
-   "category": "Finance",
-   "score": 750
-  },
-  {
-   "category": "Gaming",
-   "score": 650
+   "category": "E-commerce",
+   "score": 6000
   },
   {
    "category": "Green",
+   "score": 1500
+  },
+  {
+   "category": "Gaming",
+   "score": 1000
+  },
+  {
+   "category": "Real estate",
+   "score": 500
+  },
+  {
+   "category": "Finance",
+   "score": 300
+  },
+  {
+   "category": "Local",
    "score": 200
   }
  ],
  "words": [
   {
-   "word": "city",
-   "category": "Local",
-   "score": 1750
+   "word": "price",
+   "category": "E-commerce",
+   "score": 6000
   },
   {
-   "word": "team",
-   "category": "SaaS",
-   "score": 1200
+   "word": "green",
+   "category": "Green",
+   "score": 1500
   },
   {
-   "word": "stock",
-   "category": "Finance",
-   "score": 600
+   "word": "league",
+   "category": "Gaming",
+   "score": 500
+  },
+  {
+   "word": "terra",
+   "category": "Real estate",
+   "score": 500
+  },
+  {
+   "word": "score",
+   "category": "Gaming",
+   "score": 300
   },
   {
    "word": "cup",
    "category": "Gaming",
-   "score": 450
-  },
-  {
-   "word": "sun",
-   "category": "Green",
    "score": 200
-  },
-  {
-   "word": "king",
-   "category": "Gaming",
-   "score": 200
-  },
-  {
-   "word": "pulse",
-   "category": "SaaS",
-   "score": 200
-  },
-  {
-   "word": "silver",
-   "category": "Finance",
-   "score": 150
   },
   {
    "word": "weather",
    "category": "Local",
+   "score": 200
+  },
+  {
+   "word": "stock",
+   "category": "Finance",
+   "score": 150
+  },
+  {
+   "word": "market",
+   "category": "Finance",
    "score": 150
   }
  ]

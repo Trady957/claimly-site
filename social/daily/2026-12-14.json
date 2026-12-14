@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-14",
+ "category": "Travel",
+ "title": "Names for your travel brand",
+ "image_url": "https://claimly.ae/social/daily/2026-12-14.jpg",
+ "names": [
+  {
+   "domain": "neotrip.co",
+   "price": 22,
+   "was": 45
+  },
+  {
+   "domain": "tourhub.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "goodtour.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "swiftdrift.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "oasiswander.com",
+   "price": 15,
+   "was": 15
+  }
+ ]
+}
