@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "geos": [
   "US",
   "GB",
@@ -19,202 +19,193 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "who killed jonbenet",
-   "geo": "US",
-   "traffic": 60000
-  },
-  {
-   "q": "salário mínimo",
-   "geo": "BR",
+   "q": "real zaragoza vs barcelona",
+   "geo": "AE",
    "traffic": 20000
   },
   {
-   "q": "the hunt for gollum",
+   "q": "ريال سرقسطة ضد برشلونة",
+   "geo": "SA",
+   "traffic": 20000
+  },
+  {
+   "q": "real zaragoza vs barcelona",
+   "geo": "SA",
+   "traffic": 20000
+  },
+  {
+   "q": "chippa united f.c. vs amazulu f.c. standings",
+   "geo": "ZA",
+   "traffic": 20000
+  },
+  {
+   "q": "dow jones industrial average",
    "geo": "US",
    "traffic": 15000
   },
   {
-   "q": "usc trojans men's basketball vs texas tech red raiders men's basketball",
-   "geo": "US",
+   "q": "woolworths data breach recovery challenges",
+   "geo": "AU",
    "traffic": 15000
   },
   {
-   "q": "crystal palace f.c. vs manchester united f.c.",
-   "geo": "SG",
+   "q": "man city vs bradford city",
+   "geo": "AE",
    "traffic": 10000
   },
   {
-   "q": "الأهلي ضد بترول أسيوط",
-   "geo": "SA",
+   "q": "pluie verglaçante",
+   "geo": "CA",
+   "traffic": 7500
+  },
+  {
+   "q": "west indies vs pakistan",
+   "geo": "AE",
    "traffic": 5000
   },
   {
-   "q": "5g",
-   "geo": "DE",
+   "q": "barcelona match today",
+   "geo": "NG",
    "traffic": 5000
   },
   {
-   "q": "south africa fuel price drop",
-   "geo": "ZA",
+   "q": "real zaragoza vs fc barcelona lineups",
+   "geo": "NG",
    "traffic": 5000
   },
   {
-   "q": "ticketmaster",
+   "q": "antequera vs villarreal",
+   "geo": "NG",
+   "traffic": 5000
+  },
+  {
+   "q": "doral florida",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "raccoon attack baby",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "strike",
+   "geo": "GB",
+   "traffic": 3000
+  },
+  {
+   "q": "joão cancelo",
    "geo": "CA",
    "traffic": 3000
   },
   {
-   "q": "dax",
-   "geo": "IN",
+   "q": "ريال سرقسطة ضد برشلونة",
+   "geo": "AE",
    "traffic": 2000
   },
   {
-   "q": "trump administration green card proposal",
+   "q": "zamora vs betis",
+   "geo": "AE",
+   "traffic": 2000
+  },
+  {
+   "q": "man city vs bradford city",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "antequera vs villarreal",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "north alabama basketball",
    "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "pennsylvania lottery",
+   "q": "siena basketball",
    "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "mayor of kingstown",
+   "q": "winter 2027 anime lineup",
    "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "besiktas",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "teslarati",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "the hunt for gollum",
+   "q": "real zaragoza vs fc barcelona",
    "geo": "GB",
    "traffic": 1500
   },
   {
-   "q": "police",
-   "geo": "CA",
+   "q": "euro lottery results",
+   "geo": "GB",
    "traffic": 1500
   },
   {
-   "q": "cheese",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "li auto l8 suv",
+   "q": "isaac heeney chad warner lawsuit",
    "geo": "AU",
    "traffic": 1500
   },
   {
-   "q": "who killed jonbenét",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "finn allen",
+   "q": "orian goren",
    "geo": "IN",
    "traffic": 1000
   },
   {
-   "q": "atalanta vs genoa",
+   "q": "x men",
    "geo": "IN",
    "traffic": 1000
   },
   {
-   "q": "الأهلي ضد بترول أسيوط",
-   "geo": "AE",
+   "q": "fcb",
+   "geo": "IN",
    "traffic": 1000
   },
   {
-   "q": "emirates",
-   "geo": "AE",
-   "traffic": 1000
-  },
-  {
-   "q": "the emirates group",
-   "geo": "AE",
-   "traffic": 1000
-  },
-  {
-   "q": "الأهرام ضد البنك الاهلي",
-   "geo": "SA",
-   "traffic": 1000
-  },
-  {
-   "q": "meilleur joueur du monde world rugby",
-   "geo": "FR",
-   "traffic": 1000
-  },
-  {
-   "q": "lisnard sondage présidentielle 2027",
-   "geo": "FR",
-   "traffic": 1000
-  },
-  {
-   "q": "arrest",
-   "geo": "SG",
-   "traffic": 1000
-  },
-  {
-   "q": "youlin chen",
-   "geo": "SG",
+   "q": "dune 3",
+   "geo": "DE",
    "traffic": 1000
   }
  ],
  "categories": [
   {
-   "category": "E-commerce",
-   "score": 6000
-  },
-  {
-   "category": "Green",
-   "score": 1500
-  },
-  {
-   "category": "Gaming",
-   "score": 1000
-  },
-  {
    "category": "Real estate",
-   "score": 500
-  },
-  {
-   "category": "Finance",
-   "score": 300
+   "score": 50100
   },
   {
    "category": "Local",
-   "score": 200
+   "score": 25500
+  },
+  {
+   "category": "AI",
+   "score": 15700
+  },
+  {
+   "category": "Gaming",
+   "score": 800
+  },
+  {
+   "category": "Travel",
+   "score": 300
   }
  ],
  "words": [
   {
-   "word": "price",
-   "category": "E-commerce",
-   "score": 6000
+   "word": "city",
+   "category": "Local",
+   "score": 25300
   },
   {
-   "word": "green",
-   "category": "Green",
-   "score": 1500
+   "word": "data",
+   "category": "AI",
+   "score": 15100
   },
   {
-   "word": "league",
-   "category": "Gaming",
-   "score": 500
-  },
-  {
-   "word": "terra",
-   "category": "Real estate",
-   "score": 500
+   "word": "space",
+   "category": "AI",
+   "score": 600
   },
   {
    "word": "score",
@@ -222,24 +213,29 @@
    "score": 300
   },
   {
-   "word": "cup",
-   "category": "Gaming",
-   "score": 200
+   "word": "summit",
+   "category": "Travel",
+   "score": 300
   },
   {
-   "word": "weather",
+   "word": "cup",
+   "category": "Gaming",
+   "score": 250
+  },
+  {
+   "word": "port",
    "category": "Local",
    "score": 200
   },
   {
-   "word": "stock",
-   "category": "Finance",
+   "word": "league",
+   "category": "Gaming",
    "score": 150
   },
   {
-   "word": "market",
-   "category": "Finance",
-   "score": 150
+   "word": "game",
+   "category": "Gaming",
+   "score": 100
   }
  ]
 }
