@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-16",
+ "category": "Pets",
+ "title": "Names for your pet business",
+ "image_url": "https://claimly.ae/social/daily/2026-12-16.jpg",
+ "names": [
+  {
+   "domain": "loopwag.com",
+   "price": 25,
+   "was": 50
+  },
+  {
+   "domain": "lanepurr.com",
+   "price": 18,
+   "was": 35
+  },
+  {
+   "domain": "nuzzleowl.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "wooftrue.com",
+   "price": 18,
+   "was": 35
+  },
+  {
+   "domain": "clearcuddle.com",
+   "price": 15,
+   "was": 25
+  }
+ ]
+}
