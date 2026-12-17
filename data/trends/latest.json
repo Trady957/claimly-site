@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "geos": [
   "US",
   "GB",
@@ -19,231 +19,275 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "richards bay vs orlando pirates",
-   "geo": "ZA",
-   "traffic": 50000
+   "q": "airplane crash florida",
+   "geo": "CA",
+   "traffic": 30000
   },
   {
-   "q": "adelaide strikers vs sydney thunder standings",
-   "geo": "AU",
+   "q": "india national cricket team vs sri lanka national cricket team",
+   "geo": "SA",
+   "traffic": 20000
+  },
+  {
+   "q": "england vs south africa",
+   "geo": "ZA",
+   "traffic": 20000
+  },
+  {
+   "q": "india national cricket team vs sri lanka national cricket team",
+   "geo": "US",
    "traffic": 15000
   },
   {
-   "q": "వర్షం",
-   "geo": "IN",
-   "traffic": 5000
+   "q": "avengers doomsday post credit scene",
+   "geo": "US",
+   "traffic": 15000
   },
   {
-   "q": "रोहित शर्मा",
-   "geo": "IN",
-   "traffic": 5000
-  },
-  {
-   "q": "avishka fernando",
+   "q": "england vs south africa",
    "geo": "AE",
+   "traffic": 10000
+  },
+  {
+   "q": "england vs south africa",
+   "geo": "SA",
+   "traffic": 10000
+  },
+  {
+   "q": "india national cricket team vs sri lanka national cricket team",
+   "geo": "CA",
+   "traffic": 7500
+  },
+  {
+   "q": "india national cricket team vs sri lanka national cricket team",
+   "geo": "AU",
+   "traffic": 7500
+  },
+  {
+   "q": "a9",
+   "geo": "FR",
    "traffic": 5000
   },
   {
-   "q": "krieg",
-   "geo": "DE",
-   "traffic": 5000
+   "q": "sam altman",
+   "geo": "US",
+   "traffic": 3000
   },
   {
-   "q": "lawyer",
-   "geo": "SG",
-   "traffic": 5000
+   "q": "chipotle",
+   "geo": "US",
+   "traffic": 3000
   },
   {
-   "q": "ogunlesi on dangote refinery success",
-   "geo": "NG",
-   "traffic": 5000
-  },
-  {
-   "q": "renata del bianco",
-   "geo": "BR",
-   "traffic": 5000
-  },
-  {
-   "q": "glazers delay manchester united sale",
+   "q": "planet f1",
    "geo": "GB",
    "traffic": 3000
   },
   {
-   "q": "assault",
+   "q": "trump veto",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "donald trump epstein",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "nbl",
-   "geo": "AU",
-   "traffic": 3000
-  },
-  {
-   "q": "odisha vs sc delhi",
+   "q": "फसल बीमा",
    "geo": "IN",
    "traffic": 2000
   },
   {
-   "q": "avishka fernando",
-   "geo": "SA",
+   "q": "पेट्रोल",
+   "geo": "IN",
    "traffic": 2000
   },
   {
-   "q": "acteur",
-   "geo": "FR",
+   "q": "boris pistorius",
+   "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "stade de france",
+   "q": "19 décembre",
    "geo": "FR",
    "traffic": 2000
-  },
-  {
-   "q": "willem dafoe",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "apple iphone settlement claim",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "sydney sweeney",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "new covid variant",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "kraken",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "tanya lapointe",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "porter airlines strike update",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "lindsey vonn",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "grand theft auto vi",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "pathum nissanka",
-   "geo": "SA",
-   "traffic": 1000
-  },
-  {
-   "q": "spurs de san antonio",
-   "geo": "FR",
-   "traffic": 1000
-  },
-  {
-   "q": "cricket",
-   "geo": "SG",
-   "traffic": 1000
   },
   {
    "q": "india national cricket team vs sri lanka national cricket team",
    "geo": "SG",
-   "traffic": 1000
+   "traffic": 2000
   },
   {
-   "q": "cna news updates singapore breaches",
+   "q": "cpf basic healthcare sum 2027",
    "geo": "SG",
-   "traffic": 1000
+   "traffic": 2000
+  },
+  {
+   "q": "dbs share price drop",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "yishun",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "youtrip",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "national grid collapses",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "liverpool fc afc bournemouth",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "india national cricket team vs sri lanka national cricket team",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "srd",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "spectrum outage",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "darts",
+   "geo": "GB",
+   "traffic": 1500
   }
  ],
  "categories": [
   {
-   "category": "Legal",
-   "score": 6500
-  },
-  {
-   "category": "E-commerce",
-   "score": 3000
-  },
-  {
    "category": "SaaS",
-   "score": 2200
-  },
-  {
-   "category": "Travel",
-   "score": 850
+   "score": 110200
   },
   {
    "category": "Finance",
-   "score": 600
+   "score": 17150
   },
   {
    "category": "Creator",
-   "score": 300
+   "score": 15950
+  },
+  {
+   "category": "E-commerce",
+   "score": 3300
   },
   {
    "category": "Gaming",
-   "score": 100
+   "score": 1250
+  },
+  {
+   "category": "Real estate",
+   "score": 300
+  },
+  {
+   "category": "Food",
+   "score": 200
+  },
+  {
+   "category": "Local",
+   "score": 200
   }
  ],
  "words": [
   {
-   "word": "sale",
-   "category": "E-commerce",
-   "score": 3000
-  },
-  {
    "word": "team",
    "category": "SaaS",
-   "score": 2200
+   "score": 108200
   },
   {
-   "word": "claim",
-   "category": "Legal",
-   "score": 1500
-  },
-  {
-   "word": "travel",
-   "category": "Travel",
-   "score": 750
-  },
-  {
-   "word": "salary",
+   "word": "credit",
    "category": "Finance",
-   "score": 500
+   "score": 15000
   },
   {
-   "word": "movie",
+   "word": "scene",
    "category": "Creator",
-   "score": 300
+   "score": 15000
   },
   {
-   "word": "road",
-   "category": "Travel",
-   "score": 100
+   "word": "price",
+   "category": "E-commerce",
+   "score": 2000
   },
   {
-   "word": "league",
-   "category": "Gaming",
-   "score": 100
+   "word": "grid",
+   "category": "SaaS",
+   "score": 2000
+  },
+  {
+   "word": "pay",
+   "category": "Finance",
+   "score": 1000
   },
   {
    "word": "fund",
    "category": "Finance",
-   "score": 100
+   "score": 1000
+  },
+  {
+   "word": "mall",
+   "category": "E-commerce",
+   "score": 1000
+  },
+  {
+   "word": "king",
+   "category": "Gaming",
+   "score": 750
+  },
+  {
+   "word": "movie",
+   "category": "Creator",
+   "score": 650
+  },
+  {
+   "word": "music",
+   "category": "Creator",
+   "score": 300
+  },
+  {
+   "word": "home",
+   "category": "Real estate",
+   "score": 300
+  },
+  {
+   "word": "raid",
+   "category": "Gaming",
+   "score": 300
+  },
+  {
+   "word": "baker",
+   "category": "Food",
+   "score": 200
+  },
+  {
+   "word": "level",
+   "category": "Gaming",
+   "score": 200
+  },
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 200
+  },
+  {
+   "word": "capital",
+   "category": "Finance",
+   "score": 150
   }
  ]
 }
