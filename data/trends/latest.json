@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "geos": [
   "US",
   "GB",
@@ -19,255 +19,207 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "airplane crash florida",
-   "geo": "CA",
-   "traffic": 30000
-  },
-  {
-   "q": "india national cricket team vs sri lanka national cricket team",
-   "geo": "SA",
-   "traffic": 20000
-  },
-  {
-   "q": "england vs south africa",
-   "geo": "ZA",
-   "traffic": 20000
-  },
-  {
-   "q": "india national cricket team vs sri lanka national cricket team",
-   "geo": "US",
-   "traffic": 15000
-  },
-  {
-   "q": "avengers doomsday post credit scene",
-   "geo": "US",
-   "traffic": 15000
-  },
-  {
-   "q": "england vs south africa",
-   "geo": "AE",
-   "traffic": 10000
-  },
-  {
-   "q": "england vs south africa",
-   "geo": "SA",
-   "traffic": 10000
-  },
-  {
-   "q": "india national cricket team vs sri lanka national cricket team",
-   "geo": "CA",
-   "traffic": 7500
-  },
-  {
-   "q": "india national cricket team vs sri lanka national cricket team",
-   "geo": "AU",
-   "traffic": 7500
-  },
-  {
-   "q": "a9",
+   "q": "rachel khan",
    "geo": "FR",
+   "traffic": 50000
+  },
+  {
+   "q": "حرارة",
+   "geo": "SA",
+   "traffic": 20000
+  },
+  {
+   "q": "lottery sangbad",
+   "geo": "IN",
    "traffic": 5000
   },
   {
-   "q": "sam altman",
+   "q": "königin silvia von schweden",
+   "geo": "DE",
+   "traffic": 5000
+  },
+  {
+   "q": "florence pugh",
    "geo": "US",
    "traffic": 3000
   },
   {
-   "q": "chipotle",
-   "geo": "US",
-   "traffic": 3000
-  },
-  {
-   "q": "planet f1",
-   "geo": "GB",
-   "traffic": 3000
-  },
-  {
-   "q": "trump veto",
+   "q": "theranos elizabeth holmes",
    "geo": "CA",
    "traffic": 3000
   },
   {
-   "q": "donald trump epstein",
+   "q": "sydney fc vs perth glory",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "फसल बीमा",
+   "q": "hang seng index",
    "geo": "IN",
    "traffic": 2000
   },
   {
-   "q": "पेट्रोल",
-   "geo": "IN",
-   "traffic": 2000
-  },
-  {
-   "q": "boris pistorius",
-   "geo": "DE",
-   "traffic": 2000
-  },
-  {
-   "q": "19 décembre",
+   "q": "péninsule de crimée",
    "geo": "FR",
    "traffic": 2000
   },
   {
-   "q": "india national cricket team vs sri lanka national cricket team",
+   "q": "japan restaurant bans singaporean diners",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "cpf basic healthcare sum 2027",
+   "q": "smuggling",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "dbs share price drop",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "yishun",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "youtrip",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "national grid collapses",
+   "q": "air peace",
    "geo": "NG",
    "traffic": 2000
   },
   {
-   "q": "liverpool fc afc bournemouth",
-   "geo": "NG",
-   "traffic": 2000
-  },
-  {
-   "q": "india national cricket team vs sri lanka national cricket team",
+   "q": "gayton mckenzie",
    "geo": "ZA",
    "traffic": 2000
   },
   {
-   "q": "srd",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "spectrum outage",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "darts",
+   "q": "kevin hart",
    "geo": "GB",
    "traffic": 1500
+  },
+  {
+   "q": "bbc iplayer",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "charlie stayt",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "naga munchetty",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "dune 3",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "brn vs mdv",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "gaby köster",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "krieg ukraine news",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "krim-brücke",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "hau hoang",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "police",
+   "geo": "ZA",
+   "traffic": 1000
+  },
+  {
+   "q": "bursary",
+   "geo": "ZA",
+   "traffic": 1000
+  },
+  {
+   "q": "instituto nacional do seguro social",
+   "geo": "BR",
+   "traffic": 1000
+  },
+  {
+   "q": "中国",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "モンスト 中野",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "kerch bridge",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "iplayer",
+   "geo": "GB",
+   "traffic": 750
   }
  ],
  "categories": [
   {
+   "category": "Food",
+   "score": 2400
+  },
+  {
    "category": "SaaS",
-   "score": 110200
+   "score": 800
   },
   {
-   "category": "Finance",
-   "score": 17150
-  },
-  {
-   "category": "Creator",
-   "score": 15950
+   "category": "AI",
+   "score": 750
   },
   {
    "category": "E-commerce",
-   "score": 3300
+   "score": 500
   },
   {
    "category": "Gaming",
-   "score": 1250
-  },
-  {
-   "category": "Real estate",
-   "score": 300
-  },
-  {
-   "category": "Food",
-   "score": 200
+   "score": 150
   },
   {
    "category": "Local",
-   "score": 200
+   "score": 100
   }
  ],
  "words": [
   {
+   "word": "smart",
+   "category": "AI",
+   "score": 750
+  },
+  {
    "word": "team",
    "category": "SaaS",
-   "score": 108200
-  },
-  {
-   "word": "credit",
-   "category": "Finance",
-   "score": 15000
-  },
-  {
-   "word": "scene",
-   "category": "Creator",
-   "score": 15000
+   "score": 600
   },
   {
    "word": "price",
    "category": "E-commerce",
-   "score": 2000
+   "score": 500
   },
   {
-   "word": "grid",
+   "word": "task",
    "category": "SaaS",
-   "score": 2000
+   "score": 200
   },
   {
-   "word": "pay",
-   "category": "Finance",
-   "score": 1000
-  },
-  {
-   "word": "fund",
-   "category": "Finance",
-   "score": 1000
-  },
-  {
-   "word": "mall",
-   "category": "E-commerce",
-   "score": 1000
-  },
-  {
-   "word": "king",
-   "category": "Gaming",
-   "score": 750
-  },
-  {
-   "word": "movie",
-   "category": "Creator",
-   "score": 650
-  },
-  {
-   "word": "music",
-   "category": "Creator",
-   "score": 300
-  },
-  {
-   "word": "home",
-   "category": "Real estate",
-   "score": 300
-  },
-  {
-   "word": "raid",
-   "category": "Gaming",
-   "score": 300
+   "word": "nugget",
+   "category": "Food",
+   "score": 200
   },
   {
    "word": "baker",
@@ -275,19 +227,14 @@
    "score": 200
   },
   {
-   "word": "level",
+   "word": "cup",
    "category": "Gaming",
-   "score": 200
+   "score": 150
   },
   {
    "word": "weather",
    "category": "Local",
-   "score": 200
-  },
-  {
-   "word": "capital",
-   "category": "Finance",
-   "score": 150
+   "score": 100
   }
  ]
 }
