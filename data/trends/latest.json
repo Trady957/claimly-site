@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "geos": [
   "US",
   "GB",
@@ -19,221 +19,244 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "rachel khan",
-   "geo": "FR",
-   "traffic": 50000
-  },
-  {
-   "q": "حرارة",
-   "geo": "SA",
+   "q": "sri lanka vs india",
+   "geo": "AE",
    "traffic": 20000
   },
   {
-   "q": "lottery sangbad",
+   "q": "ind vs sl",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "geo": "AE",
+   "traffic": 10000
+  },
+  {
+   "q": "sri lanka vs india",
+   "geo": "SA",
+   "traffic": 10000
+  },
+  {
+   "q": "cricket",
+   "geo": "GB",
+   "traffic": 7500
+  },
+  {
+   "q": "snowfall",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "india national cricket team",
    "geo": "IN",
    "traffic": 5000
   },
   {
-   "q": "königin silvia von schweden",
-   "geo": "DE",
+   "q": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "geo": "SA",
    "traffic": 5000
   },
   {
-   "q": "florence pugh",
+   "q": "snow storm weather forecast",
    "geo": "US",
    "traffic": 3000
   },
   {
-   "q": "theranos elizabeth holmes",
+   "q": "ind vs sl",
    "geo": "CA",
    "traffic": 3000
   },
   {
-   "q": "sydney fc vs perth glory",
+   "q": "sl vs ind",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "hang seng index",
+   "q": "chi mcbride death",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "இலங்கை தேசிய கிரிக்கெட் அணி - இந்தியா தேசிய கிரிக்கெட் அணி போட்டியின் ஸ்கோர்கார்டு",
    "geo": "IN",
    "traffic": 2000
   },
   {
-   "q": "péninsule de crimée",
-   "geo": "FR",
-   "traffic": 2000
-  },
-  {
-   "q": "japan restaurant bans singaporean diners",
+   "q": "sri lanka vs india",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "smuggling",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "air peace",
+   "q": "lionel messi",
    "geo": "NG",
    "traffic": 2000
   },
   {
-   "q": "gayton mckenzie",
+   "q": "sri lanka vs india",
    "geo": "ZA",
    "traffic": 2000
   },
   {
-   "q": "kevin hart",
-   "geo": "GB",
+   "q": "sun city owner resignation",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "powerball results 2026",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "m-net",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "toronto raptors x golden state warriors",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "ブラッサム",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "melbourne city fc vs melbourne victory",
+   "geo": "AU",
    "traffic": 1500
   },
   {
-   "q": "bbc iplayer",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "charlie stayt",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "naga munchetty",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "dune 3",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "brn vs mdv",
-   "geo": "IN",
+   "q": "إيران",
+   "geo": "AE",
    "traffic": 1000
   },
   {
-   "q": "gaby köster",
+   "q": "ind vs sl",
    "geo": "DE",
    "traffic": 1000
   },
   {
-   "q": "krieg ukraine news",
-   "geo": "DE",
-   "traffic": 1000
-  },
-  {
-   "q": "krim-brücke",
-   "geo": "DE",
-   "traffic": 1000
-  },
-  {
-   "q": "hau hoang",
+   "q": "sri lanka national cricket team vs india national cricket team match scorecard",
    "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "police",
-   "geo": "ZA",
+   "q": "alice huang",
+   "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "bursary",
-   "geo": "ZA",
+   "q": "united states forces japan",
+   "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "instituto nacional do seguro social",
-   "geo": "BR",
+   "q": "appeal",
+   "geo": "NG",
    "traffic": 1000
   },
   {
-   "q": "中国",
+   "q": "ヒロアカ 映画",
    "geo": "JP",
    "traffic": 1000
   },
   {
-   "q": "モンスト 中野",
-   "geo": "JP",
-   "traffic": 1000
-  },
-  {
-   "q": "kerch bridge",
-   "geo": "GB",
-   "traffic": 750
-  },
-  {
-   "q": "iplayer",
+   "q": "cfb",
    "geo": "GB",
    "traffic": 750
   }
  ],
  "categories": [
   {
-   "category": "Food",
-   "score": 2400
-  },
-  {
    "category": "SaaS",
-   "score": 800
-  },
-  {
-   "category": "AI",
-   "score": 750
-  },
-  {
-   "category": "E-commerce",
-   "score": 500
-  },
-  {
-   "category": "Gaming",
-   "score": 150
+   "score": 39900
   },
   {
    "category": "Local",
+   "score": 7200
+  },
+  {
+   "category": "Green",
+   "score": 2000
+  },
+  {
+   "category": "Creator",
+   "score": 450
+  },
+  {
+   "category": "Gaming",
+   "score": 400
+  },
+  {
+   "category": "Real estate",
+   "score": 300
+  },
+  {
+   "category": "AI",
+   "score": 200
+  },
+  {
+   "category": "Finance",
    "score": 100
   }
  ],
  "words": [
   {
-   "word": "smart",
-   "category": "AI",
-   "score": 750
-  },
-  {
    "word": "team",
    "category": "SaaS",
-   "score": 600
-  },
-  {
-   "word": "price",
-   "category": "E-commerce",
-   "score": 500
-  },
-  {
-   "word": "task",
-   "category": "SaaS",
-   "score": 200
-  },
-  {
-   "word": "nugget",
-   "category": "Food",
-   "score": 200
-  },
-  {
-   "word": "baker",
-   "category": "Food",
-   "score": 200
-  },
-  {
-   "word": "cup",
-   "category": "Gaming",
-   "score": 150
+   "score": 39900
   },
   {
    "word": "weather",
    "category": "Local",
+   "score": 3700
+  },
+  {
+   "word": "city",
+   "category": "Local",
+   "score": 3500
+  },
+  {
+   "word": "sun",
+   "category": "Green",
+   "score": 2000
+  },
+  {
+   "word": "play",
+   "category": "Gaming",
+   "score": 300
+  },
+  {
+   "word": "house",
+   "category": "Real estate",
+   "score": 300
+  },
+  {
+   "word": "movie",
+   "category": "Creator",
+   "score": 300
+  },
+  {
+   "word": "vision",
+   "category": "AI",
+   "score": 200
+  },
+  {
+   "word": "star",
+   "category": "Creator",
+   "score": 150
+  },
+  {
+   "word": "tax",
+   "category": "Finance",
+   "score": 100
+  },
+  {
+   "word": "cup",
+   "category": "Gaming",
    "score": 100
   }
  ]

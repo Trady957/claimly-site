@@ -1,0 +1,263 @@
+{
+ "date": "2026-12-19",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "sri lanka vs india",
+   "geo": "AE",
+   "traffic": 20000
+  },
+  {
+   "q": "ind vs sl",
+   "geo": "US",
+   "traffic": 15000
+  },
+  {
+   "q": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "geo": "AE",
+   "traffic": 10000
+  },
+  {
+   "q": "sri lanka vs india",
+   "geo": "SA",
+   "traffic": 10000
+  },
+  {
+   "q": "cricket",
+   "geo": "GB",
+   "traffic": 7500
+  },
+  {
+   "q": "snowfall",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "india national cricket team",
+   "geo": "IN",
+   "traffic": 5000
+  },
+  {
+   "q": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "geo": "SA",
+   "traffic": 5000
+  },
+  {
+   "q": "snow storm weather forecast",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "ind vs sl",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "sl vs ind",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "chi mcbride death",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "இலங்கை தேசிய கிரிக்கெட் அணி - இந்தியா தேசிய கிரிக்கெட் அணி போட்டியின் ஸ்கோர்கார்டு",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "sri lanka vs india",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "lionel messi",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "sri lanka vs india",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "sun city owner resignation",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "powerball results 2026",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "m-net",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "toronto raptors x golden state warriors",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "ブラッサム",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "melbourne city fc vs melbourne victory",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "إيران",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "ind vs sl",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "alice huang",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "united states forces japan",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "appeal",
+   "geo": "NG",
+   "traffic": 1000
+  },
+  {
+   "q": "ヒロアカ 映画",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "cfb",
+   "geo": "GB",
+   "traffic": 750
+  }
+ ],
+ "categories": [
+  {
+   "category": "SaaS",
+   "score": 39900
+  },
+  {
+   "category": "Local",
+   "score": 7200
+  },
+  {
+   "category": "Green",
+   "score": 2000
+  },
+  {
+   "category": "Creator",
+   "score": 450
+  },
+  {
+   "category": "Gaming",
+   "score": 400
+  },
+  {
+   "category": "Real estate",
+   "score": 300
+  },
+  {
+   "category": "AI",
+   "score": 200
+  },
+  {
+   "category": "Finance",
+   "score": 100
+  }
+ ],
+ "words": [
+  {
+   "word": "team",
+   "category": "SaaS",
+   "score": 39900
+  },
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 3700
+  },
+  {
+   "word": "city",
+   "category": "Local",
+   "score": 3500
+  },
+  {
+   "word": "sun",
+   "category": "Green",
+   "score": 2000
+  },
+  {
+   "word": "play",
+   "category": "Gaming",
+   "score": 300
+  },
+  {
+   "word": "house",
+   "category": "Real estate",
+   "score": 300
+  },
+  {
+   "word": "movie",
+   "category": "Creator",
+   "score": 300
+  },
+  {
+   "word": "vision",
+   "category": "AI",
+   "score": 200
+  },
+  {
+   "word": "star",
+   "category": "Creator",
+   "score": 150
+  },
+  {
+   "word": "tax",
+   "category": "Finance",
+   "score": 100
+  },
+  {
+   "word": "cup",
+   "category": "Gaming",
+   "score": 100
+  }
+ ]
+}
