@@ -1,0 +1,254 @@
+{
+ "date": "2026-12-20",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "electricity",
+   "geo": "ZA",
+   "traffic": 500000
+  },
+  {
+   "q": "fake cyclist protest image singapore",
+   "geo": "SG",
+   "traffic": 10000
+  },
+  {
+   "q": "バス旅",
+   "geo": "JP",
+   "traffic": 10000
+  },
+  {
+   "q": "sco vs hur",
+   "geo": "AU",
+   "traffic": 7500
+  },
+  {
+   "q": "شركة خزين للغاز",
+   "geo": "SA",
+   "traffic": 5000
+  },
+  {
+   "q": "adelaide united vs newcastle jets",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "बीबीसी",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "zimbabwe bank south africa exit",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "brb",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "epic games jogo grátis",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "cuba",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "佐野海舟",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "did sentry die in doomsday",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "kindergarten",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "counterterrorism",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "services cricket team vs saurashtra cricket team",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "new zealand national cricket team vs australia national cricket team",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "قنصلية",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "endrick",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "ming tsai",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "bubble tea",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "barcelona most valuable players history",
+   "geo": "NG",
+   "traffic": 1000
+  },
+  {
+   "q": "estêvão willian",
+   "geo": "NG",
+   "traffic": 1000
+  },
+  {
+   "q": "perácio grande rio",
+   "geo": "BR",
+   "traffic": 1000
+  },
+  {
+   "q": "ふかわりょう",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "踏切",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "北朝鮮",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "nz vs aus",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "does doomsday have a post credit scene",
+   "geo": "CA",
+   "traffic": 750
+  },
+  {
+   "q": "dinghy",
+   "geo": "CA",
+   "traffic": 750
+  }
+ ],
+ "categories": [
+  {
+   "category": "SaaS",
+   "score": 4000
+  },
+  {
+   "category": "Finance",
+   "score": 2950
+  },
+  {
+   "category": "Gaming",
+   "score": 2100
+  },
+  {
+   "category": "Food",
+   "score": 1700
+  },
+  {
+   "category": "Creator",
+   "score": 750
+  },
+  {
+   "category": "Local",
+   "score": 600
+  },
+  {
+   "category": "E-commerce",
+   "score": 300
+  }
+ ],
+ "words": [
+  {
+   "word": "team",
+   "category": "SaaS",
+   "score": 4000
+  },
+  {
+   "word": "bank",
+   "category": "Finance",
+   "score": 2200
+  },
+  {
+   "word": "game",
+   "category": "Gaming",
+   "score": 2000
+  },
+  {
+   "word": "tea",
+   "category": "Food",
+   "score": 1000
+  },
+  {
+   "word": "credit",
+   "category": "Finance",
+   "score": 750
+  },
+  {
+   "word": "scene",
+   "category": "Creator",
+   "score": 750
+  },
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 600
+  },
+  {
+   "word": "nugget",
+   "category": "Food",
+   "score": 500
+  },
+  {
+   "word": "shop",
+   "category": "E-commerce",
+   "score": 300
+  },
+  {
+   "word": "play",
+   "category": "Gaming",
+   "score": 100
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "geos": [
   "US",
   "GB",
@@ -19,243 +19,234 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "sri lanka vs india",
-   "geo": "AE",
-   "traffic": 20000
+   "q": "electricity",
+   "geo": "ZA",
+   "traffic": 500000
   },
   {
-   "q": "ind vs sl",
-   "geo": "US",
-   "traffic": 15000
-  },
-  {
-   "q": "sri lanka national cricket team vs india national cricket team match scorecard",
-   "geo": "AE",
+   "q": "fake cyclist protest image singapore",
+   "geo": "SG",
    "traffic": 10000
   },
   {
-   "q": "sri lanka vs india",
-   "geo": "SA",
+   "q": "バス旅",
+   "geo": "JP",
    "traffic": 10000
   },
   {
-   "q": "cricket",
-   "geo": "GB",
+   "q": "sco vs hur",
+   "geo": "AU",
    "traffic": 7500
   },
   {
-   "q": "snowfall",
-   "geo": "US",
-   "traffic": 6000
-  },
-  {
-   "q": "india national cricket team",
-   "geo": "IN",
-   "traffic": 5000
-  },
-  {
-   "q": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "q": "شركة خزين للغاز",
    "geo": "SA",
    "traffic": 5000
   },
   {
-   "q": "snow storm weather forecast",
-   "geo": "US",
-   "traffic": 3000
-  },
-  {
-   "q": "ind vs sl",
-   "geo": "CA",
-   "traffic": 3000
-  },
-  {
-   "q": "sl vs ind",
+   "q": "adelaide united vs newcastle jets",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "chi mcbride death",
-   "geo": "AU",
-   "traffic": 3000
-  },
-  {
-   "q": "இலங்கை தேசிய கிரிக்கெட் அணி - இந்தியா தேசிய கிரிக்கெட் அணி போட்டியின் ஸ்கோர்கார்டு",
+   "q": "बीबीसी",
    "geo": "IN",
    "traffic": 2000
   },
   {
-   "q": "sri lanka vs india",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "lionel messi",
-   "geo": "NG",
-   "traffic": 2000
-  },
-  {
-   "q": "sri lanka vs india",
+   "q": "zimbabwe bank south africa exit",
    "geo": "ZA",
    "traffic": 2000
   },
   {
-   "q": "sun city owner resignation",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "powerball results 2026",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "m-net",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "toronto raptors x golden state warriors",
+   "q": "brb",
    "geo": "BR",
    "traffic": 2000
   },
   {
-   "q": "ブラッサム",
+   "q": "epic games jogo grátis",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "cuba",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "佐野海舟",
    "geo": "JP",
    "traffic": 2000
   },
   {
-   "q": "melbourne city fc vs melbourne victory",
-   "geo": "AU",
+   "q": "did sentry die in doomsday",
+   "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "إيران",
+   "q": "kindergarten",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "counterterrorism",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "services cricket team vs saurashtra cricket team",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "new zealand national cricket team vs australia national cricket team",
    "geo": "AE",
    "traffic": 1000
   },
   {
-   "q": "ind vs sl",
-   "geo": "DE",
+   "q": "قنصلية",
+   "geo": "SA",
    "traffic": 1000
   },
   {
-   "q": "sri lanka national cricket team vs india national cricket team match scorecard",
+   "q": "endrick",
    "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "alice huang",
+   "q": "ming tsai",
    "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "united states forces japan",
+   "q": "bubble tea",
    "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "appeal",
+   "q": "barcelona most valuable players history",
    "geo": "NG",
    "traffic": 1000
   },
   {
-   "q": "ヒロアカ 映画",
+   "q": "estêvão willian",
+   "geo": "NG",
+   "traffic": 1000
+  },
+  {
+   "q": "perácio grande rio",
+   "geo": "BR",
+   "traffic": 1000
+  },
+  {
+   "q": "ふかわりょう",
    "geo": "JP",
    "traffic": 1000
   },
   {
-   "q": "cfb",
+   "q": "踏切",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "北朝鮮",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "nz vs aus",
    "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "does doomsday have a post credit scene",
+   "geo": "CA",
+   "traffic": 750
+  },
+  {
+   "q": "dinghy",
+   "geo": "CA",
    "traffic": 750
   }
  ],
  "categories": [
   {
    "category": "SaaS",
-   "score": 39900
-  },
-  {
-   "category": "Local",
-   "score": 7200
-  },
-  {
-   "category": "Green",
-   "score": 2000
-  },
-  {
-   "category": "Creator",
-   "score": 450
-  },
-  {
-   "category": "Gaming",
-   "score": 400
-  },
-  {
-   "category": "Real estate",
-   "score": 300
-  },
-  {
-   "category": "AI",
-   "score": 200
+   "score": 4000
   },
   {
    "category": "Finance",
-   "score": 100
+   "score": 2950
+  },
+  {
+   "category": "Gaming",
+   "score": 2100
+  },
+  {
+   "category": "Food",
+   "score": 1700
+  },
+  {
+   "category": "Creator",
+   "score": 750
+  },
+  {
+   "category": "Local",
+   "score": 600
+  },
+  {
+   "category": "E-commerce",
+   "score": 300
   }
  ],
  "words": [
   {
    "word": "team",
    "category": "SaaS",
-   "score": 39900
+   "score": 4000
+  },
+  {
+   "word": "bank",
+   "category": "Finance",
+   "score": 2200
+  },
+  {
+   "word": "game",
+   "category": "Gaming",
+   "score": 2000
+  },
+  {
+   "word": "tea",
+   "category": "Food",
+   "score": 1000
+  },
+  {
+   "word": "credit",
+   "category": "Finance",
+   "score": 750
+  },
+  {
+   "word": "scene",
+   "category": "Creator",
+   "score": 750
   },
   {
    "word": "weather",
    "category": "Local",
-   "score": 3700
+   "score": 600
   },
   {
-   "word": "city",
-   "category": "Local",
-   "score": 3500
+   "word": "nugget",
+   "category": "Food",
+   "score": 500
   },
   {
-   "word": "sun",
-   "category": "Green",
-   "score": 2000
+   "word": "shop",
+   "category": "E-commerce",
+   "score": 300
   },
   {
    "word": "play",
-   "category": "Gaming",
-   "score": 300
-  },
-  {
-   "word": "house",
-   "category": "Real estate",
-   "score": 300
-  },
-  {
-   "word": "movie",
-   "category": "Creator",
-   "score": 300
-  },
-  {
-   "word": "vision",
-   "category": "AI",
-   "score": 200
-  },
-  {
-   "word": "star",
-   "category": "Creator",
-   "score": 150
-  },
-  {
-   "word": "tax",
-   "category": "Finance",
-   "score": 100
-  },
-  {
-   "word": "cup",
    "category": "Gaming",
    "score": 100
   }
