@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "geos": [
   "US",
   "GB",
@@ -19,235 +19,240 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "electricity",
-   "geo": "ZA",
-   "traffic": 500000
-  },
-  {
-   "q": "fake cyclist protest image singapore",
-   "geo": "SG",
+   "q": "मैच",
+   "geo": "IN",
    "traffic": 10000
   },
   {
-   "q": "バス旅",
-   "geo": "JP",
-   "traffic": 10000
+   "q": "universal credit",
+   "geo": "GB",
+   "traffic": 7500
   },
   {
-   "q": "sco vs hur",
+   "q": "pre-christmas weather warnings victoria",
    "geo": "AU",
    "traffic": 7500
   },
   {
-   "q": "شركة خزين للغاز",
+   "q": "charlie kirk",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "భారత జాతీయ క్రికెట్ జట్టు",
+   "geo": "IN",
+   "traffic": 5000
+  },
+  {
+   "q": "abu dhabi",
+   "geo": "AE",
+   "traffic": 5000
+  },
+  {
+   "q": "موعد اذان الظهر",
    "geo": "SA",
    "traffic": 5000
   },
   {
-   "q": "adelaide united vs newcastle jets",
-   "geo": "AU",
-   "traffic": 3000
+   "q": "potsdam",
+   "geo": "DE",
+   "traffic": 5000
   },
   {
-   "q": "बीबीसी",
-   "geo": "IN",
+   "q": "vincent kompany",
+   "geo": "DE",
+   "traffic": 5000
+  },
+  {
+   "q": "mahamid arabs",
+   "geo": "NG",
+   "traffic": 5000
+  },
+  {
+   "q": "emirates road",
+   "geo": "AE",
    "traffic": 2000
   },
   {
-   "q": "zimbabwe bank south africa exit",
+   "q": "2025–2027 world test championship",
+   "geo": "AE",
+   "traffic": 2000
+  },
+  {
+   "q": "hamza la douane hopital",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "marks and spencer",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "bedok tent collapse bird contest",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "pension",
    "geo": "ZA",
    "traffic": 2000
   },
   {
-   "q": "brb",
+   "q": "quem ama cuida",
    "geo": "BR",
    "traffic": 2000
   },
   {
-   "q": "epic games jogo grátis",
-   "geo": "BR",
-   "traffic": 2000
-  },
-  {
-   "q": "cuba",
-   "geo": "BR",
-   "traffic": 2000
-  },
-  {
-   "q": "佐野海舟",
+   "q": "恋 さん",
    "geo": "JP",
    "traffic": 2000
   },
   {
-   "q": "did sentry die in doomsday",
+   "q": "donald trump cuba",
    "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "kindergarten",
+   "q": "los angeles weather",
    "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "counterterrorism",
-   "geo": "GB",
+   "q": "trump immigration",
+   "geo": "US",
    "traffic": 1500
   },
   {
-   "q": "services cricket team vs saurashtra cricket team",
-   "geo": "IN",
+   "q": "nbl",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "chelsea green",
+   "geo": "DE",
    "traffic": 1000
   },
   {
-   "q": "new zealand national cricket team vs australia national cricket team",
-   "geo": "AE",
+   "q": "scuderia ferrari",
+   "geo": "DE",
    "traffic": 1000
   },
   {
-   "q": "قنصلية",
-   "geo": "SA",
+   "q": "ester expósito",
+   "geo": "FR",
    "traffic": 1000
   },
   {
-   "q": "endrick",
-   "geo": "SG",
-   "traffic": 1000
-  },
-  {
-   "q": "ming tsai",
-   "geo": "SG",
-   "traffic": 1000
-  },
-  {
-   "q": "bubble tea",
-   "geo": "SG",
-   "traffic": 1000
-  },
-  {
-   "q": "barcelona most valuable players history",
+   "q": "economic and financial crimes commission",
    "geo": "NG",
    "traffic": 1000
   },
   {
-   "q": "estêvão willian",
-   "geo": "NG",
+   "q": "kwazulu-natal",
+   "geo": "ZA",
    "traffic": 1000
   },
   {
-   "q": "perácio grande rio",
-   "geo": "BR",
-   "traffic": 1000
-  },
-  {
-   "q": "ふかわりょう",
+   "q": "木原美悠",
    "geo": "JP",
    "traffic": 1000
   },
   {
-   "q": "踏切",
-   "geo": "JP",
-   "traffic": 1000
-  },
-  {
-   "q": "北朝鮮",
-   "geo": "JP",
-   "traffic": 1000
-  },
-  {
-   "q": "nz vs aus",
-   "geo": "GB",
-   "traffic": 750
-  },
-  {
-   "q": "does doomsday have a post credit scene",
+   "q": "northern lights forecast",
    "geo": "CA",
    "traffic": 750
   },
   {
-   "q": "dinghy",
+   "q": "pike",
    "geo": "CA",
    "traffic": 750
   }
  ],
  "categories": [
   {
-   "category": "SaaS",
-   "score": 4000
-  },
-  {
    "category": "Finance",
-   "score": 2950
-  },
-  {
-   "category": "Gaming",
-   "score": 2100
-  },
-  {
-   "category": "Food",
-   "score": 1700
-  },
-  {
-   "category": "Creator",
-   "score": 750
+   "score": 9500
   },
   {
    "category": "Local",
-   "score": 600
+   "score": 9300
+  },
+  {
+   "category": "Travel",
+   "score": 2100
+  },
+  {
+   "category": "Creator",
+   "score": 1000
+  },
+  {
+   "category": "Green",
+   "score": 1000
   },
   {
    "category": "E-commerce",
-   "score": 300
+   "score": 500
+  },
+  {
+   "category": "Health",
+   "score": 400
   }
  ],
  "words": [
   {
-   "word": "team",
-   "category": "SaaS",
-   "score": 4000
-  },
-  {
-   "word": "bank",
-   "category": "Finance",
-   "score": 2200
-  },
-  {
-   "word": "game",
-   "category": "Gaming",
-   "score": 2000
-  },
-  {
-   "word": "tea",
-   "category": "Food",
-   "score": 1000
+   "word": "weather",
+   "category": "Local",
+   "score": 9300
   },
   {
    "word": "credit",
    "category": "Finance",
-   "score": 750
+   "score": 7500
   },
   {
-   "word": "scene",
+   "word": "road",
+   "category": "Travel",
+   "score": 2000
+  },
+  {
+   "word": "pension",
+   "category": "Finance",
+   "score": 2000
+  },
+  {
+   "word": "green",
+   "category": "Green",
+   "score": 1000
+  },
+  {
+   "word": "star",
    "category": "Creator",
-   "score": 750
+   "score": 700
   },
   {
-   "word": "weather",
-   "category": "Local",
-   "score": 600
-  },
-  {
-   "word": "nugget",
-   "category": "Food",
+   "word": "mall",
+   "category": "E-commerce",
    "score": 500
   },
   {
-   "word": "shop",
-   "category": "E-commerce",
+   "word": "movie",
+   "category": "Creator",
    "score": 300
   },
   {
-   "word": "play",
-   "category": "Gaming",
+   "word": "tennis",
+   "category": "Health",
+   "score": 200
+  },
+  {
+   "word": "fitness",
+   "category": "Health",
+   "score": 200
+  },
+  {
+   "word": "coast",
+   "category": "Travel",
    "score": 100
   }
  ]
