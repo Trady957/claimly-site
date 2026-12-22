@@ -1,5 +1,5 @@
 {
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "geos": [
   "US",
   "GB",
@@ -19,240 +19,266 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "मैच",
-   "geo": "IN",
-   "traffic": 10000
-  },
-  {
-   "q": "universal credit",
-   "geo": "GB",
-   "traffic": 7500
-  },
-  {
-   "q": "pre-christmas weather warnings victoria",
-   "geo": "AU",
-   "traffic": 7500
-  },
-  {
-   "q": "charlie kirk",
+   "q": "snap",
    "geo": "US",
-   "traffic": 6000
+   "traffic": 15000
   },
   {
-   "q": "భారత జాతీయ క్రికెట్ జట్టు",
-   "geo": "IN",
-   "traffic": 5000
+   "q": "jake fraser-mcgurk",
+   "geo": "AU",
+   "traffic": 15000
   },
   {
-   "q": "abu dhabi",
-   "geo": "AE",
-   "traffic": 5000
-  },
-  {
-   "q": "موعد اذان الظهر",
-   "geo": "SA",
-   "traffic": 5000
-  },
-  {
-   "q": "potsdam",
-   "geo": "DE",
-   "traffic": 5000
-  },
-  {
-   "q": "vincent kompany",
-   "geo": "DE",
-   "traffic": 5000
-  },
-  {
-   "q": "mahamid arabs",
-   "geo": "NG",
-   "traffic": 5000
-  },
-  {
-   "q": "emirates road",
-   "geo": "AE",
-   "traffic": 2000
-  },
-  {
-   "q": "2025–2027 world test championship",
-   "geo": "AE",
-   "traffic": 2000
-  },
-  {
-   "q": "hamza la douane hopital",
-   "geo": "FR",
-   "traffic": 2000
-  },
-  {
-   "q": "marks and spencer",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "bedok tent collapse bird contest",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "pension",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "quem ama cuida",
+   "q": "folha de sp",
    "geo": "BR",
-   "traffic": 2000
+   "traffic": 5000
   },
   {
-   "q": "恋 さん",
-   "geo": "JP",
-   "traffic": 2000
-  },
-  {
-   "q": "donald trump cuba",
+   "q": "tucson weather",
    "geo": "US",
-   "traffic": 1500
+   "traffic": 3000
   },
   {
-   "q": "los angeles weather",
-   "geo": "US",
-   "traffic": 1500
+   "q": "tottenham transfer window",
+   "geo": "GB",
+   "traffic": 3000
   },
   {
-   "q": "trump immigration",
-   "geo": "US",
-   "traffic": 1500
+   "q": "coal tariffs",
+   "geo": "CA",
+   "traffic": 3000
   },
   {
-   "q": "nbl",
+   "q": "greenland",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "ren vs six",
    "geo": "AU",
-   "traffic": 1500
+   "traffic": 3000
   },
   {
-   "q": "chelsea green",
+   "q": "தமிழ் நாடு",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "gta",
+   "geo": "DE",
+   "traffic": 2000
+  },
+  {
+   "q": "andy lau daughter at concert",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "chavalit yongchaiyudh",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "circles.life m1 network outage",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "choi si-hun",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "melbourne renegades vs sydney sixers match scorecard",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "epic games",
    "geo": "DE",
    "traffic": 1000
   },
   {
-   "q": "scuderia ferrari",
-   "geo": "DE",
-   "traffic": 1000
-  },
-  {
-   "q": "ester expósito",
+   "q": "laure boulleau",
    "geo": "FR",
    "traffic": 1000
   },
   {
-   "q": "economic and financial crimes commission",
+   "q": "senior officer",
    "geo": "NG",
    "traffic": 1000
   },
   {
-   "q": "kwazulu-natal",
+   "q": "actionsa",
    "geo": "ZA",
    "traffic": 1000
   },
   {
-   "q": "木原美悠",
+   "q": "小沢一郎",
    "geo": "JP",
    "traffic": 1000
   },
   {
-   "q": "northern lights forecast",
+   "q": "poundland",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "uk winter weather charts snow",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "king ramses ii",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "grand theft auto vi snow",
    "geo": "CA",
    "traffic": 750
   },
   {
-   "q": "pike",
-   "geo": "CA",
+   "q": "melbourne renegades vs sydney sixers match scorecard",
+   "geo": "AU",
    "traffic": 750
+  },
+  {
+   "q": "josh brown",
+   "geo": "AU",
+   "traffic": 750
+  },
+  {
+   "q": "deadpool",
+   "geo": "US",
+   "traffic": 600
+  },
+  {
+   "q": "justicia",
+   "geo": "US",
+   "traffic": 600
+  },
+  {
+   "q": "காந்திபுரம்",
+   "geo": "IN",
+   "traffic": 500
+  },
+  {
+   "q": "claude opus 5.6",
+   "geo": "AE",
+   "traffic": 500
   }
  ],
  "categories": [
   {
-   "category": "Finance",
-   "score": 9500
-  },
-  {
    "category": "Local",
-   "score": 9300
-  },
-  {
-   "category": "Travel",
-   "score": 2100
-  },
-  {
-   "category": "Creator",
-   "score": 1000
-  },
-  {
-   "category": "Green",
-   "score": 1000
-  },
-  {
-   "category": "E-commerce",
-   "score": 500
+   "score": 3750
   },
   {
    "category": "Health",
-   "score": 400
+   "score": 2000
+  },
+  {
+   "category": "Gaming",
+   "score": 1900
+  },
+  {
+   "category": "Food",
+   "score": 500
+  },
+  {
+   "category": "Travel",
+   "score": 500
+  },
+  {
+   "category": "E-commerce",
+   "score": 200
+  },
+  {
+   "category": "Creator",
+   "score": 150
+  },
+  {
+   "category": "Green",
+   "score": 150
+  },
+  {
+   "category": "Pets",
+   "score": 150
+  },
+  {
+   "category": "SaaS",
+   "score": 100
+  },
+  {
+   "category": "Legal",
+   "score": 100
   }
  ],
  "words": [
   {
    "word": "weather",
    "category": "Local",
-   "score": 9300
+   "score": 3750
   },
   {
-   "word": "credit",
-   "category": "Finance",
-   "score": 7500
-  },
-  {
-   "word": "road",
-   "category": "Travel",
+   "word": "life",
+   "category": "Health",
    "score": 2000
   },
   {
-   "word": "pension",
-   "category": "Finance",
-   "score": 2000
-  },
-  {
-   "word": "green",
-   "category": "Green",
+   "word": "game",
+   "category": "Gaming",
    "score": 1000
   },
   {
-   "word": "star",
-   "category": "Creator",
-   "score": 700
+   "word": "king",
+   "category": "Gaming",
+   "score": 750
   },
   {
-   "word": "mall",
-   "category": "E-commerce",
+   "word": "nugget",
+   "category": "Food",
    "score": 500
   },
   {
-   "word": "movie",
-   "category": "Creator",
-   "score": 300
-  },
-  {
-   "word": "tennis",
-   "category": "Health",
-   "score": 200
-  },
-  {
-   "word": "fitness",
-   "category": "Health",
-   "score": 200
-  },
-  {
-   "word": "coast",
+   "word": "travel",
    "category": "Travel",
+   "score": 500
+  },
+  {
+   "word": "price",
+   "category": "E-commerce",
+   "score": 200
+  },
+  {
+   "word": "video",
+   "category": "Creator",
+   "score": 150
+  },
+  {
+   "word": "garden",
+   "category": "Green",
+   "score": 150
+  },
+  {
+   "word": "dog",
+   "category": "Pets",
+   "score": 150
+  },
+  {
+   "word": "cup",
+   "category": "Gaming",
+   "score": 150
+  },
+  {
+   "word": "team",
+   "category": "SaaS",
+   "score": 100
+  },
+  {
+   "word": "court",
+   "category": "Legal",
    "score": 100
   }
  ]

@@ -218,3 +218,5 @@ shopsell.shop
 counsellex.com
 shelfretail.com
 covepulse.com
+naloia.com
+storelane.shop
