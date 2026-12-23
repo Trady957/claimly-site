@@ -1,0 +1,270 @@
+{
+ "date": "2026-12-23",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "weather tornado warning",
+   "geo": "US",
+   "traffic": 30000
+  },
+  {
+   "q": "sassa grant payment dates 2027",
+   "geo": "ZA",
+   "traffic": 20000
+  },
+  {
+   "q": "pleine lune froide",
+   "geo": "FR",
+   "traffic": 10000
+  },
+  {
+   "q": "aditya mittal",
+   "geo": "IN",
+   "traffic": 5000
+  },
+  {
+   "q": "uae diesel petrol trends 2026",
+   "geo": "AE",
+   "traffic": 5000
+  },
+  {
+   "q": "earthquake today",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "apple iphone security breach",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "noël",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "كسوف الشمس",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "volkswagen ag",
+   "geo": "DE",
+   "traffic": 2000
+  },
+  {
+   "q": "arzt",
+   "geo": "DE",
+   "traffic": 2000
+  },
+  {
+   "q": "coe",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "judge",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "cooper flagg",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "centerpoint outage",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "uncontacted tribe amazon",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "famous deaths 2026",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "sydney thunder vs adelaide strikers",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "woolworths supermarket",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "first round university offers",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "valerie paecht",
+   "geo": "FR",
+   "traffic": 1000
+  },
+  {
+   "q": "singapore companies cyber defence advice",
+   "geo": "SG",
+   "traffic": 1000
+  },
+  {
+   "q": "travel visa",
+   "geo": "NG",
+   "traffic": 1000
+  },
+  {
+   "q": "天皇杯 放送",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "琴ヶ梅",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "navidad",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "lotto max winning numbers",
+   "geo": "CA",
+   "traffic": 750
+  },
+  {
+   "q": "snow storm calgary",
+   "geo": "CA",
+   "traffic": 750
+  },
+  {
+   "q": "united vs taipans",
+   "geo": "AU",
+   "traffic": 750
+  },
+  {
+   "q": "grease",
+   "geo": "US",
+   "traffic": 600
+  }
+ ],
+ "categories": [
+  {
+   "category": "Local",
+   "score": 30600
+  },
+  {
+   "category": "Finance",
+   "score": 1600
+  },
+  {
+   "category": "Travel",
+   "score": 1100
+  },
+  {
+   "category": "Creator",
+   "score": 700
+  },
+  {
+   "category": "Green",
+   "score": 200
+  },
+  {
+   "category": "Pets",
+   "score": 200
+  }
+ ],
+ "words": [
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 30300
+  },
+  {
+   "word": "travel",
+   "category": "Travel",
+   "score": 1000
+  },
+  {
+   "word": "bank",
+   "category": "Finance",
+   "score": 600
+  },
+  {
+   "word": "wage",
+   "category": "Finance",
+   "score": 500
+  },
+  {
+   "word": "near",
+   "category": "Local",
+   "score": 300
+  },
+  {
+   "word": "movie",
+   "category": "Creator",
+   "score": 300
+  },
+  {
+   "word": "credit",
+   "category": "Finance",
+   "score": 300
+  },
+  {
+   "word": "scene",
+   "category": "Creator",
+   "score": 300
+  },
+  {
+   "word": "cat",
+   "category": "Pets",
+   "score": 200
+  },
+  {
+   "word": "gold",
+   "category": "Finance",
+   "score": 200
+  },
+  {
+   "word": "star",
+   "category": "Creator",
+   "score": 100
+  },
+  {
+   "word": "eco",
+   "category": "Green",
+   "score": 100
+  },
+  {
+   "word": "holiday",
+   "category": "Travel",
+   "score": 100
+  },
+  {
+   "word": "green",
+   "category": "Green",
+   "score": 100
+  }
+ ]
+}

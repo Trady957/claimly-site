@@ -1,33 +1,33 @@
 {
- "date": "2026-12-22",
- "category": "Food",
- "title": "Names for your café or food brand",
- "image_url": "https://claimly.ae/social/daily/2026-12-22.jpg",
+ "date": "2026-12-23",
+ "category": "Legal",
+ "title": "Names for your law or consulting firm",
+ "image_url": "https://claimly.ae/social/daily/2026-12-23.jpg",
  "names": [
   {
-   "domain": "dishevo.co",
-   "price": 22,
-   "was": 45
-  },
-  {
-   "domain": "wisebrew.co",
+   "domain": "wellclaim.co",
    "price": 20,
-   "was": 39
+   "was": 40
   },
   {
-   "domain": "grazeary.com",
+   "domain": "justiceova.com",
+   "price": 15,
+   "was": 15
+  },
+  {
+   "domain": "laneclause.com",
+   "price": 15,
+   "was": 20
+  },
+  {
+   "domain": "notarycalm.com",
    "price": 15,
    "was": 25
   },
   {
-   "domain": "lanefeast.com",
-   "price": 18,
-   "was": 35
-  },
-  {
-   "domain": "morselify.com",
-   "price": 18,
-   "was": 35
+   "domain": "counselwave.com",
+   "price": 15,
+   "was": 25
   }
  ]
 }
