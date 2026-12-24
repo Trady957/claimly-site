@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "geos": [
   "US",
   "GB",
@@ -19,251 +19,294 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "weather tornado warning",
-   "geo": "US",
-   "traffic": 30000
+   "q": "umno quit anwar cabinet",
+   "geo": "SG",
+   "traffic": 5000
   },
   {
-   "q": "sassa grant payment dates 2027",
-   "geo": "ZA",
-   "traffic": 20000
+   "q": "2027 coe bidding schedule changes",
+   "geo": "SG",
+   "traffic": 5000
   },
   {
-   "q": "pleine lune froide",
-   "geo": "FR",
-   "traffic": 10000
+   "q": "herança",
+   "geo": "BR",
+   "traffic": 5000
   },
   {
-   "q": "aditya mittal",
+   "q": "banks cyber attacks",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "oracle co-ceo on job cuts",
    "geo": "IN",
-   "traffic": 5000
-  },
-  {
-   "q": "uae diesel petrol trends 2026",
-   "geo": "AE",
-   "traffic": 5000
-  },
-  {
-   "q": "earthquake today",
-   "geo": "US",
-   "traffic": 3000
-  },
-  {
-   "q": "apple iphone security breach",
-   "geo": "CA",
-   "traffic": 3000
-  },
-  {
-   "q": "noël",
-   "geo": "CA",
-   "traffic": 3000
-  },
-  {
-   "q": "كسوف الشمس",
-   "geo": "SA",
    "traffic": 2000
   },
   {
-   "q": "volkswagen ag",
+   "q": "sanktion",
    "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "arzt",
+   "q": "epic games store gratis spiele",
    "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "coe",
+   "q": "louis bielle-biarrey",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "nhg data breach",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "judge",
-   "geo": "SG",
+   "q": "tony elumelu",
+   "geo": "NG",
    "traffic": 2000
   },
   {
-   "q": "cooper flagg",
+   "q": "lotto max",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "reforma tributária",
    "geo": "BR",
    "traffic": 2000
   },
   {
-   "q": "centerpoint outage",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "uncontacted tribe amazon",
+   "q": "anthony barry",
    "geo": "GB",
    "traffic": 1500
   },
   {
-   "q": "famous deaths 2026",
-   "geo": "GB",
-   "traffic": 1500
-  },
-  {
-   "q": "sydney thunder vs adelaide strikers",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "woolworths supermarket",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "first round university offers",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "valerie paecht",
-   "geo": "FR",
+   "q": "shai hope",
+   "geo": "IN",
    "traffic": 1000
   },
   {
-   "q": "singapore companies cyber defence advice",
+   "q": "موت",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "ahmed al-fahad al-ahmed al-sabah",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "megaspeed",
    "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "travel visa",
-   "geo": "NG",
+   "q": "singapore police stolen crypto recovery",
+   "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "天皇杯 放送",
-   "geo": "JP",
+   "q": "clippers vs warriors",
+   "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "琴ヶ梅",
-   "geo": "JP",
+   "q": "vehicle",
+   "geo": "ZA",
    "traffic": 1000
   },
   {
-   "q": "navidad",
+   "q": "christmas eve weather alerts sa",
+   "geo": "ZA",
+   "traffic": 1000
+  },
+  {
+   "q": "absa",
+   "geo": "ZA",
+   "traffic": 1000
+  },
+  {
+   "q": "incredible hulk coaster death",
    "geo": "GB",
    "traffic": 750
   },
   {
-   "q": "lotto max winning numbers",
+   "q": "emily in paris season 6",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "bet365",
    "geo": "CA",
    "traffic": 750
   },
   {
-   "q": "snow storm calgary",
-   "geo": "CA",
-   "traffic": 750
+   "q": "history",
+   "geo": "US",
+   "traffic": 600
   },
   {
-   "q": "united vs taipans",
-   "geo": "AU",
-   "traffic": 750
+   "q": "power outage near me",
+   "geo": "US",
+   "traffic": 600
   },
   {
-   "q": "grease",
+   "q": "am",
+   "geo": "US",
+   "traffic": 600
+  },
+  {
+   "q": "consumers energy",
+   "geo": "US",
+   "traffic": 600
+  },
+  {
+   "q": "perth wildcats",
    "geo": "US",
    "traffic": 600
   }
  ],
  "categories": [
   {
-   "category": "Local",
-   "score": 30600
-  },
-  {
    "category": "Finance",
-   "score": 1600
+   "score": 3000
   },
   {
-   "category": "Travel",
-   "score": 1100
+   "category": "Gaming",
+   "score": 2500
   },
   {
-   "category": "Creator",
-   "score": 700
+   "category": "AI",
+   "score": 2300
+  },
+  {
+   "category": "Local",
+   "score": 2200
+  },
+  {
+   "category": "E-commerce",
+   "score": 2000
+  },
+  {
+   "category": "Crypto",
+   "score": 1300
+  },
+  {
+   "category": "Legal",
+   "score": 800
   },
   {
    "category": "Green",
+   "score": 600
+  },
+  {
+   "category": "Creator",
+   "score": 500
+  },
+  {
+   "category": "Marketing",
    "score": 200
   },
   {
-   "category": "Pets",
-   "score": 200
+   "category": "Travel",
+   "score": 100
+  },
+  {
+   "category": "Education",
+   "score": 100
+  },
+  {
+   "category": "SaaS",
+   "score": 100
   }
  ],
  "words": [
   {
-   "word": "weather",
-   "category": "Local",
-   "score": 30300
-  },
-  {
-   "word": "travel",
-   "category": "Travel",
-   "score": 1000
-  },
-  {
    "word": "bank",
    "category": "Finance",
-   "score": 600
+   "score": 3000
   },
   {
-   "word": "wage",
-   "category": "Finance",
-   "score": 500
+   "word": "data",
+   "category": "AI",
+   "score": 2300
+  },
+  {
+   "word": "game",
+   "category": "Gaming",
+   "score": 2000
+  },
+  {
+   "word": "store",
+   "category": "E-commerce",
+   "score": 2000
+  },
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 1600
+  },
+  {
+   "word": "crypto",
+   "category": "Crypto",
+   "score": 1000
   },
   {
    "word": "near",
    "category": "Local",
-   "score": 300
+   "score": 600
+  },
+  {
+   "word": "energy",
+   "category": "Green",
+   "score": 600
+  },
+  {
+   "word": "king",
+   "category": "Gaming",
+   "score": 500
   },
   {
    "word": "movie",
    "category": "Creator",
+   "score": 500
+  },
+  {
+   "word": "legal",
+   "category": "Legal",
+   "score": 500
+  },
+  {
+   "word": "stake",
+   "category": "Crypto",
    "score": 300
   },
   {
-   "word": "credit",
-   "category": "Finance",
+   "word": "law",
+   "category": "Legal",
    "score": 300
   },
   {
-   "word": "scene",
-   "category": "Creator",
-   "score": 300
-  },
-  {
-   "word": "cat",
-   "category": "Pets",
+   "word": "promo",
+   "category": "Marketing",
    "score": 200
   },
   {
-   "word": "gold",
-   "category": "Finance",
-   "score": 200
-  },
-  {
-   "word": "star",
-   "category": "Creator",
-   "score": 100
-  },
-  {
-   "word": "eco",
-   "category": "Green",
-   "score": 100
-  },
-  {
-   "word": "holiday",
+   "word": "road",
    "category": "Travel",
    "score": 100
   },
   {
-   "word": "green",
-   "category": "Green",
+   "word": "school",
+   "category": "Education",
+   "score": 100
+  },
+  {
+   "word": "flow",
+   "category": "SaaS",
    "score": 100
   }
  ]
