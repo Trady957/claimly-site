@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-25",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "مواقيت الصلاة",
+   "geo": "SA",
+   "traffic": 10000
+  },
+  {
+   "q": "états-unis",
+   "geo": "FR",
+   "traffic": 10000
+  },
+  {
+   "q": "apple",
+   "geo": "GB",
+   "traffic": 7500
+  },
+  {
+   "q": "canada banks",
+   "geo": "CA",
+   "traffic": 7500
+  },
+  {
+   "q": "terremoto",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "coach",
+   "geo": "US",
+   "traffic": 6000
+  },
+  {
+   "q": "geld",
+   "geo": "DE",
+   "traffic": 5000
+  },
+  {
+   "q": "toulouse",
+   "geo": "FR",
+   "traffic": 5000
+  },
+  {
+   "q": "australia snowfall",
+   "geo": "ZA",
+   "traffic": 5000
+  },
+  {
+   "q": "meta glasses",
+   "geo": "US",
+   "traffic": 3000
+  },
+  {
+   "q": "roblox",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "apple tv shows cancelled",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "nbl",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "शाहरुख़ ख़ान",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "బంగ్లాదేశ్",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "রান",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "نادي الوصل",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "cleaver",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "domestic worker",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "nsfas funding shortfall 2027",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "gayton mckenzie lightning strike warning",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "jo1",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "ネクスコ 西日本",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "串カツ田中",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "cain dingle",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "chatgpt",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "iraq",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "رياض الصلح",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "trump serbien",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "agriculteur",
+   "geo": "FR",
+   "traffic": 1000
+  }
+ ],
+ "categories": [
+  {
+   "category": "Finance",
+   "score": 7500
+  },
+  {
+   "category": "Creator",
+   "score": 3550
+  },
+  {
+   "category": "SaaS",
+   "score": 1100
+  },
+  {
+   "category": "Legal",
+   "score": 600
+  },
+  {
+   "category": "AI",
+   "score": 600
+  },
+  {
+   "category": "Local",
+   "score": 500
+  },
+  {
+   "category": "Green",
+   "score": 500
+  },
+  {
+   "category": "Gaming",
+   "score": 300
+  },
+  {
+   "category": "Pets",
+   "score": 300
+  },
+  {
+   "category": "Food",
+   "score": 200
+  },
+  {
+   "category": "E-commerce",
+   "score": 200
+  },
+  {
+   "category": "Health",
+   "score": 150
+  }
+ ],
+ "words": [
+  {
+   "word": "bank",
+   "category": "Finance",
+   "score": 7500
+  },
+  {
+   "word": "show",
+   "category": "Creator",
+   "score": 3000
+  },
+  {
+   "word": "team",
+   "category": "SaaS",
+   "score": 1000
+  },
+  {
+   "word": "court",
+   "category": "Legal",
+   "score": 500
+  },
+  {
+   "word": "vision",
+   "category": "AI",
+   "score": 500
+  },
+  {
+   "word": "star",
+   "category": "Creator",
+   "score": 400
+  },
+  {
+   "word": "city",
+   "category": "Local",
+   "score": 350
+  },
+  {
+   "word": "king",
+   "category": "Gaming",
+   "score": 300
+  },
+  {
+   "word": "cat",
+   "category": "Pets",
+   "score": 300
+  },
+  {
+   "word": "tree",
+   "category": "Green",
+   "score": 300
+  },
+  {
+   "word": "pizza",
+   "category": "Food",
+   "score": 200
+  },
+  {
+   "word": "mall",
+   "category": "E-commerce",
+   "score": 200
+  },
+  {
+   "word": "ocean",
+   "category": "Green",
+   "score": 200
+  },
+  {
+   "word": "near",
+   "category": "Local",
+   "score": 150
+  },
+  {
+   "word": "golf",
+   "category": "Health",
+   "score": 150
+  },
+  {
+   "word": "movie",
+   "category": "Creator",
+   "score": 150
+  },
+  {
+   "word": "app",
+   "category": "SaaS",
+   "score": 100
+  },
+  {
+   "word": "case",
+   "category": "Legal",
+   "score": 100
+  },
+  {
+   "word": "robot",
+   "category": "AI",
+   "score": 100
+  }
+ ]
+}
