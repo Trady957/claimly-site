@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-26",
+ "category": "Local",
+ "title": "Names for your local business",
+ "image_url": "https://claimly.ae/social/daily/2026-12-26.jpg",
+ "names": [
+  {
+   "domain": "civicix.com",
+   "price": 22,
+   "was": 45
+  },
+  {
+   "domain": "shipbloom.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "smartship.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "regionery.com",
+   "price": 15,
+   "was": 25
+  },
+  {
+   "domain": "countyward.com",
+   "price": 15,
+   "was": 25
+  }
+ ]
+}

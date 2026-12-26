@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "geos": [
   "US",
   "GB",
@@ -19,300 +19,253 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "مواقيت الصلاة",
+   "q": "south africa vs england",
+   "geo": "ZA",
+   "traffic": 20000
+  },
+  {
+   "q": "south africa vs england",
+   "geo": "AU",
+   "traffic": 15000
+  },
+  {
+   "q": "south africa vs england",
+   "geo": "AE",
+   "traffic": 10000
+  },
+  {
+   "q": "south africa vs england",
    "geo": "SA",
    "traffic": 10000
   },
   {
-   "q": "états-unis",
-   "geo": "FR",
+   "q": "ماذا قالت اصاله عن محمد منير",
+   "geo": "SA",
    "traffic": 10000
   },
   {
-   "q": "apple",
-   "geo": "GB",
-   "traffic": 7500
-  },
-  {
-   "q": "canada banks",
-   "geo": "CA",
-   "traffic": 7500
-  },
-  {
-   "q": "terremoto",
+   "q": "sa vs eng",
    "geo": "US",
    "traffic": 6000
   },
   {
-   "q": "coach",
+   "q": "kick",
    "geo": "US",
    "traffic": 6000
   },
   {
-   "q": "geld",
-   "geo": "DE",
+   "q": "rsaf maritime medevac december 25",
+   "geo": "SG",
    "traffic": 5000
   },
   {
-   "q": "toulouse",
-   "geo": "FR",
-   "traffic": 5000
-  },
-  {
-   "q": "australia snowfall",
-   "geo": "ZA",
-   "traffic": 5000
-  },
-  {
-   "q": "meta glasses",
-   "geo": "US",
-   "traffic": 3000
-  },
-  {
-   "q": "roblox",
+   "q": "donald trump cuba",
    "geo": "CA",
    "traffic": 3000
   },
   {
-   "q": "apple tv shows cancelled",
+   "q": "indigo",
    "geo": "CA",
    "traffic": 3000
   },
   {
-   "q": "nbl",
+   "q": "western sydney wanderers fc vs newcastle jets",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "शाहरुख़ ख़ान",
+   "q": "qantas flights",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "gus atkinson",
    "geo": "IN",
    "traffic": 2000
   },
   {
-   "q": "బంగ్లాదేశ్",
-   "geo": "IN",
+   "q": "uae january 2027 fuel forecast",
+   "geo": "AE",
    "traffic": 2000
   },
   {
-   "q": "রান",
-   "geo": "IN",
+   "q": "مجلس أبوظبي للتخطيط العمراني",
+   "geo": "AE",
    "traffic": 2000
   },
   {
-   "q": "نادي الوصل",
+   "q": "طقس",
    "geo": "SA",
    "traffic": 2000
   },
   {
-   "q": "cleaver",
+   "q": "gens du voyage",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "lisnard sondage présidentielle 2027",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "mount alvernia hospital",
    "geo": "SG",
    "traffic": 2000
   },
   {
-   "q": "domestic worker",
-   "geo": "SG",
+   "q": "warriors",
+   "geo": "BR",
    "traffic": 2000
   },
   {
-   "q": "nsfas funding shortfall 2027",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "gayton mckenzie lightning strike warning",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "jo1",
+   "q": "陸上自衛隊",
    "geo": "JP",
    "traffic": 2000
   },
   {
-   "q": "ネクスコ 西日本",
+   "q": "福岡 県議会 原口 剣 生",
    "geo": "JP",
    "traffic": 2000
   },
   {
-   "q": "串カツ田中",
-   "geo": "JP",
-   "traffic": 2000
-  },
-  {
-   "q": "cain dingle",
+   "q": "calima lanzarote weather",
    "geo": "GB",
    "traffic": 1500
   },
   {
-   "q": "chatgpt",
+   "q": "sone aluko",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "flights canceled",
    "geo": "CA",
    "traffic": 1500
   },
   {
-   "q": "iraq",
+   "q": "sa vs eng",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "shane van gisbergen",
    "geo": "AU",
    "traffic": 1500
   },
   {
-   "q": "رياض الصلح",
-   "geo": "SA",
+   "q": "கிரிக்கெட்",
+   "geo": "IN",
    "traffic": 1000
   },
   {
-   "q": "trump serbien",
-   "geo": "DE",
+   "q": "jofra archer",
+   "geo": "IN",
    "traffic": 1000
   },
   {
-   "q": "agriculteur",
-   "geo": "FR",
+   "q": "passport fraud",
+   "geo": "AE",
    "traffic": 1000
   }
  ],
  "categories": [
   {
-   "category": "Finance",
-   "score": 7500
-  },
-  {
-   "category": "Creator",
-   "score": 3550
-  },
-  {
-   "category": "SaaS",
-   "score": 1100
-  },
-  {
-   "category": "Legal",
-   "score": 600
-  },
-  {
-   "category": "AI",
-   "score": 600
+   "category": "Travel",
+   "score": 6500
   },
   {
    "category": "Local",
-   "score": 500
-  },
-  {
-   "category": "Green",
-   "score": 500
-  },
-  {
-   "category": "Gaming",
-   "score": 300
-  },
-  {
-   "category": "Pets",
-   "score": 300
+   "score": 1650
   },
   {
    "category": "Food",
-   "score": 200
+   "score": 1150
+  },
+  {
+   "category": "Gaming",
+   "score": 900
+  },
+  {
+   "category": "Creator",
+   "score": 750
   },
   {
    "category": "E-commerce",
+   "score": 400
+  },
+  {
+   "category": "Finance",
    "score": 200
   },
   {
-   "category": "Health",
+   "category": "SaaS",
+   "score": 200
+  },
+  {
+   "category": "Green",
    "score": 150
   }
  ],
  "words": [
   {
-   "word": "bank",
-   "category": "Finance",
-   "score": 7500
+   "word": "flight",
+   "category": "Travel",
+   "score": 4500
   },
   {
-   "word": "show",
-   "category": "Creator",
-   "score": 3000
+   "word": "voyage",
+   "category": "Travel",
+   "score": 2000
   },
   {
-   "word": "team",
-   "category": "SaaS",
-   "score": 1000
-  },
-  {
-   "word": "court",
-   "category": "Legal",
-   "score": 500
-  },
-  {
-   "word": "vision",
-   "category": "AI",
-   "score": 500
-  },
-  {
-   "word": "star",
-   "category": "Creator",
-   "score": 400
-  },
-  {
-   "word": "city",
+   "word": "weather",
    "category": "Local",
-   "score": 350
+   "score": 1500
   },
   {
-   "word": "king",
-   "category": "Gaming",
-   "score": 300
-  },
-  {
-   "word": "cat",
-   "category": "Pets",
-   "score": 300
-  },
-  {
-   "word": "tree",
-   "category": "Green",
-   "score": 300
-  },
-  {
-   "word": "pizza",
+   "word": "nugget",
    "category": "Food",
-   "score": 200
+   "score": 1150
   },
   {
-   "word": "mall",
-   "category": "E-commerce",
-   "score": 200
-  },
-  {
-   "word": "ocean",
-   "category": "Green",
-   "score": 200
-  },
-  {
-   "word": "near",
-   "category": "Local",
-   "score": 150
-  },
-  {
-   "word": "golf",
-   "category": "Health",
-   "score": 150
+   "word": "game",
+   "category": "Gaming",
+   "score": 750
   },
   {
    "word": "movie",
    "category": "Creator",
+   "score": 750
+  },
+  {
+   "word": "bank",
+   "category": "Finance",
+   "score": 200
+  },
+  {
+   "word": "team",
+   "category": "SaaS",
+   "score": 200
+  },
+  {
+   "word": "fern",
+   "category": "Green",
    "score": 150
   },
   {
-   "word": "app",
-   "category": "SaaS",
-   "score": 100
+   "word": "boss",
+   "category": "Gaming",
+   "score": 150
   },
   {
-   "word": "case",
-   "category": "Legal",
-   "score": 100
+   "word": "street",
+   "category": "Local",
+   "score": 150
   },
   {
-   "word": "robot",
-   "category": "AI",
+   "word": "price",
+   "category": "E-commerce",
    "score": 100
   }
  ]
