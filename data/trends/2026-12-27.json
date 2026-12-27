@@ -1,0 +1,306 @@
+{
+ "date": "2026-12-27",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "jessica biel and justin timberlake",
+   "geo": "CA",
+   "traffic": 15000
+  },
+  {
+   "q": "australia national cricket team vs new zealand national cricket team",
+   "geo": "AE",
+   "traffic": 10000
+  },
+  {
+   "q": "élimination star academy 2026",
+   "geo": "FR",
+   "traffic": 10000
+  },
+  {
+   "q": "resident loses suit against mcst",
+   "geo": "SG",
+   "traffic": 10000
+  },
+  {
+   "q": "notícia",
+   "geo": "BR",
+   "traffic": 10000
+  },
+  {
+   "q": "横山典弘",
+   "geo": "JP",
+   "traffic": 10000
+  },
+  {
+   "q": "harry brook",
+   "geo": "IN",
+   "traffic": 5000
+  },
+  {
+   "q": "sa vs eng",
+   "geo": "ZA",
+   "traffic": 5000
+  },
+  {
+   "q": "ガクト",
+   "geo": "JP",
+   "traffic": 5000
+  },
+  {
+   "q": "matt hennig",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "adelaide united vs central coast mariners",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "exam city intimation slip rrb ntpc ug",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "musiala",
+   "geo": "DE",
+   "traffic": 2000
+  },
+  {
+   "q": "gens du voyage",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "lawsuit",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "csa police ai data breaches",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "darts schedule",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "a league",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "david warner",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "beefeater aeg unilux data leak",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "hezbollah",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "sacha boey",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "renovierung",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "transfer",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "queen",
+   "geo": "BR",
+   "traffic": 1000
+  },
+  {
+   "q": "train disruption northern england scotland",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "the moon tonight",
+   "geo": "CA",
+   "traffic": 750
+  },
+  {
+   "q": "netflix movies",
+   "geo": "CA",
+   "traffic": 750
+  },
+  {
+   "q": "clavicular",
+   "geo": "AU",
+   "traffic": 750
+  },
+  {
+   "q": "rockstar games gta vi",
+   "geo": "AU",
+   "traffic": 750
+  }
+ ],
+ "categories": [
+  {
+   "category": "SaaS",
+   "score": 20200
+  },
+  {
+   "category": "Education",
+   "score": 12000
+  },
+  {
+   "category": "Creator",
+   "score": 10750
+  },
+  {
+   "category": "Travel",
+   "score": 5700
+  },
+  {
+   "category": "AI",
+   "score": 3500
+  },
+  {
+   "category": "Gaming",
+   "score": 2250
+  },
+  {
+   "category": "Local",
+   "score": 2000
+  },
+  {
+   "category": "E-commerce",
+   "score": 600
+  },
+  {
+   "category": "Green",
+   "score": 200
+  },
+  {
+   "category": "Finance",
+   "score": 150
+  }
+ ],
+ "words": [
+  {
+   "word": "team",
+   "category": "SaaS",
+   "score": 20200
+  },
+  {
+   "word": "star",
+   "category": "Creator",
+   "score": 10000
+  },
+  {
+   "word": "academy",
+   "category": "Education",
+   "score": 10000
+  },
+  {
+   "word": "data",
+   "category": "AI",
+   "score": 3500
+  },
+  {
+   "word": "coast",
+   "category": "Travel",
+   "score": 3400
+  },
+  {
+   "word": "exam",
+   "category": "Education",
+   "score": 2000
+  },
+  {
+   "word": "city",
+   "category": "Local",
+   "score": 2000
+  },
+  {
+   "word": "voyage",
+   "category": "Travel",
+   "score": 2000
+  },
+  {
+   "word": "league",
+   "category": "Gaming",
+   "score": 1500
+  },
+  {
+   "word": "movie",
+   "category": "Creator",
+   "score": 750
+  },
+  {
+   "word": "game",
+   "category": "Gaming",
+   "score": 750
+  },
+  {
+   "word": "mall",
+   "category": "E-commerce",
+   "score": 300
+  },
+  {
+   "word": "island",
+   "category": "Travel",
+   "score": 300
+  },
+  {
+   "word": "sale",
+   "category": "E-commerce",
+   "score": 150
+  },
+  {
+   "word": "store",
+   "category": "E-commerce",
+   "score": 150
+  },
+  {
+   "word": "yield",
+   "category": "Finance",
+   "score": 150
+  },
+  {
+   "word": "sun",
+   "category": "Green",
+   "score": 100
+  },
+  {
+   "word": "root",
+   "category": "Green",
+   "score": 100
+  }
+ ]
+}

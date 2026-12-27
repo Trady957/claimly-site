@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-27",
+ "category": "Travel",
+ "title": "Names for your travel brand",
+ "image_url": "https://claimly.ae/social/daily/2026-12-27.jpg",
+ "names": [
+  {
+   "domain": "welljet.co",
+   "price": 22,
+   "was": 45
+  },
+  {
+   "domain": "explorefox.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "voyagewave.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "lanevoyage.com",
+   "price": 15,
+   "was": 20
+  },
+  {
+   "domain": "primevoyage.co",
+   "price": 20,
+   "was": 39
+  }
+ ]
+}

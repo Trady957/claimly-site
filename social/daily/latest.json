@@ -1,33 +1,33 @@
 {
- "date": "2026-12-26",
- "category": "Local",
- "title": "Names for your local business",
- "image_url": "https://claimly.ae/social/daily/2026-12-26.jpg",
+ "date": "2026-12-27",
+ "category": "Travel",
+ "title": "Names for your travel brand",
+ "image_url": "https://claimly.ae/social/daily/2026-12-27.jpg",
  "names": [
   {
-   "domain": "civicix.com",
+   "domain": "welljet.co",
    "price": 22,
    "was": 45
   },
   {
-   "domain": "shipbloom.co",
-   "price": 20,
-   "was": 40
-  },
-  {
-   "domain": "smartship.co",
+   "domain": "explorefox.co",
    "price": 20,
    "was": 39
   },
   {
-   "domain": "regionery.com",
-   "price": 15,
-   "was": 25
+   "domain": "voyagewave.co",
+   "price": 20,
+   "was": 39
   },
   {
-   "domain": "countyward.com",
+   "domain": "lanevoyage.com",
    "price": 15,
-   "was": 25
+   "was": 20
+  },
+  {
+   "domain": "primevoyage.co",
+   "price": 20,
+   "was": 39
   }
  ]
 }
