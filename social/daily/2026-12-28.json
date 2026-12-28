@@ -1,0 +1,33 @@
+{
+ "date": "2026-12-28",
+ "category": "E-commerce",
+ "title": "Names for your online store",
+ "image_url": "https://claimly.ae/social/daily/2026-12-28.jpg",
+ "names": [
+  {
+   "domain": "mallfox.co",
+   "price": 30,
+   "was": 60
+  },
+  {
+   "domain": "tryvend.co",
+   "price": 25,
+   "was": 50
+  },
+  {
+   "domain": "vendera.co",
+   "price": 22,
+   "was": 45
+  },
+  {
+   "domain": "mallpeak.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "storeova.com",
+   "price": 22,
+   "was": 45
+  }
+ ]
+}

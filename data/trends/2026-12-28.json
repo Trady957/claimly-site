@@ -1,0 +1,249 @@
+{
+ "date": "2026-12-28",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "new ott release movies",
+   "geo": "IN",
+   "traffic": 20000
+  },
+  {
+   "q": "silvester",
+   "geo": "DE",
+   "traffic": 20000
+  },
+  {
+   "q": "us cuba",
+   "geo": "CA",
+   "traffic": 15000
+  },
+  {
+   "q": "vidange",
+   "geo": "FR",
+   "traffic": 10000
+  },
+  {
+   "q": "california sikh temple shooting",
+   "geo": "CA",
+   "traffic": 7500
+  },
+  {
+   "q": "woolworths free produce meat clearance",
+   "geo": "AU",
+   "traffic": 7500
+  },
+  {
+   "q": "bt86",
+   "geo": "IN",
+   "traffic": 5000
+  },
+  {
+   "q": "vendée",
+   "geo": "FR",
+   "traffic": 5000
+  },
+  {
+   "q": "cuba",
+   "geo": "SG",
+   "traffic": 5000
+  },
+  {
+   "q": "mount fuji",
+   "geo": "SG",
+   "traffic": 5000
+  },
+  {
+   "q": "scoot sia power bank ban",
+   "geo": "SG",
+   "traffic": 5000
+  },
+  {
+   "q": "roberto de zerbi",
+   "geo": "GB",
+   "traffic": 3000
+  },
+  {
+   "q": "hezbollah commander",
+   "geo": "GB",
+   "traffic": 3000
+  },
+  {
+   "q": "immigration",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "बकाया",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "indian expat big ticket win",
+   "geo": "AE",
+   "traffic": 2000
+  },
+  {
+   "q": "assurance vie",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "lagos abuja ethanol petrol pilot",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "chiefs pirates downs transfer rumors",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "national student financial aid scheme",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "covid symptoms",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "cuba états-unis",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "david bedingham",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "cuba news",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "قمار",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "david bedingham",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "ingolf winter prowin",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "krankenhaus",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "juri knorr",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "kulmbach",
+   "geo": "DE",
+   "traffic": 1000
+  }
+ ],
+ "categories": [
+  {
+   "category": "Creator",
+   "score": 20950
+  },
+  {
+   "category": "E-commerce",
+   "score": 5000
+  },
+  {
+   "category": "Finance",
+   "score": 5000
+  },
+  {
+   "category": "Gaming",
+   "score": 750
+  },
+  {
+   "category": "Travel",
+   "score": 300
+  },
+  {
+   "category": "Legal",
+   "score": 200
+  },
+  {
+   "category": "Education",
+   "score": 150
+  }
+ ],
+ "words": [
+  {
+   "word": "movie",
+   "category": "Creator",
+   "score": 20600
+  },
+  {
+   "word": "vend",
+   "category": "E-commerce",
+   "score": 5000
+  },
+  {
+   "word": "bank",
+   "category": "Finance",
+   "score": 5000
+  },
+  {
+   "word": "king",
+   "category": "Gaming",
+   "score": 750
+  },
+  {
+   "word": "road",
+   "category": "Travel",
+   "score": 300
+  },
+  {
+   "word": "court",
+   "category": "Legal",
+   "score": 200
+  },
+  {
+   "word": "studio",
+   "category": "Creator",
+   "score": 200
+  },
+  {
+   "word": "bright",
+   "category": "Education",
+   "score": 150
+  },
+  {
+   "word": "star",
+   "category": "Creator",
+   "score": 150
+  }
+ ]
+}
