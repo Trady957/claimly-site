@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "geos": [
   "US",
   "GB",
@@ -19,231 +19,270 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "new ott release movies",
-   "geo": "IN",
-   "traffic": 20000
-  },
-  {
-   "q": "silvester",
-   "geo": "DE",
-   "traffic": 20000
-  },
-  {
-   "q": "us cuba",
-   "geo": "CA",
-   "traffic": 15000
-  },
-  {
-   "q": "vidange",
+   "q": "2027",
    "geo": "FR",
    "traffic": 10000
   },
   {
-   "q": "california sikh temple shooting",
-   "geo": "CA",
-   "traffic": 7500
+   "q": "vent tempête",
+   "geo": "FR",
+   "traffic": 10000
   },
   {
-   "q": "woolworths free produce meat clearance",
-   "geo": "AU",
-   "traffic": 7500
-  },
-  {
-   "q": "bt86",
+   "q": "उत्तर प्रदेश",
    "geo": "IN",
    "traffic": 5000
   },
   {
-   "q": "vendée",
-   "geo": "FR",
-   "traffic": 5000
-  },
-  {
-   "q": "cuba",
-   "geo": "SG",
-   "traffic": 5000
-  },
-  {
-   "q": "mount fuji",
-   "geo": "SG",
-   "traffic": 5000
-  },
-  {
-   "q": "scoot sia power bank ban",
-   "geo": "SG",
-   "traffic": 5000
-  },
-  {
-   "q": "roberto de zerbi",
-   "geo": "GB",
-   "traffic": 3000
-  },
-  {
-   "q": "hezbollah commander",
-   "geo": "GB",
-   "traffic": 3000
-  },
-  {
-   "q": "immigration",
-   "geo": "CA",
-   "traffic": 3000
-  },
-  {
-   "q": "बकाया",
+   "q": "new covid variant pj 2.1",
    "geo": "IN",
-   "traffic": 2000
+   "traffic": 5000
   },
   {
-   "q": "indian expat big ticket win",
-   "geo": "AE",
-   "traffic": 2000
+   "q": "اليَمَن",
+   "geo": "SA",
+   "traffic": 5000
   },
   {
-   "q": "assurance vie",
+   "q": "prisonnier",
    "geo": "FR",
-   "traffic": 2000
+   "traffic": 5000
   },
   {
-   "q": "lagos abuja ethanol petrol pilot",
-   "geo": "NG",
-   "traffic": 2000
+   "q": "ihh healthcare digital platforms breach",
+   "geo": "SG",
+   "traffic": 5000
   },
   {
-   "q": "chiefs pirates downs transfer rumors",
-   "geo": "ZA",
-   "traffic": 2000
+   "q": "鈴木京香",
+   "geo": "JP",
+   "traffic": 5000
   },
   {
-   "q": "national student financial aid scheme",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "covid symptoms",
+   "q": "lake tahoe weather",
    "geo": "US",
-   "traffic": 1500
+   "traffic": 3000
   },
   {
-   "q": "cuba états-unis",
+   "q": "spike in heart attacks",
+   "geo": "GB",
+   "traffic": 3000
+  },
+  {
+   "q": "2026 small boat crossings drop",
+   "geo": "GB",
+   "traffic": 3000
+  },
+  {
+   "q": "julián quiñones",
+   "geo": "CA",
+   "traffic": 3000
+  },
+  {
+   "q": "star trek actress dies",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "harry brook",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "kagiso rabada",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "jee main",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "محمد البرادعي",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "syrien",
+   "geo": "DE",
+   "traffic": 2000
+  },
+  {
+   "q": "air france",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "saison 1 de star academy",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "nicole seah",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "andy lau jj lin connection",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "zahid hamidi removed deputy pm",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "dane paterson",
+   "geo": "ZA",
+   "traffic": 2000
+  },
+  {
+   "q": "star trek actress dies",
    "geo": "CA",
    "traffic": 1500
   },
   {
-   "q": "david bedingham",
-   "geo": "AE",
-   "traffic": 1000
+   "q": "roma",
+   "geo": "CA",
+   "traffic": 1500
   },
   {
-   "q": "cuba news",
-   "geo": "AE",
-   "traffic": 1000
+   "q": "actor sues rockstar games",
+   "geo": "CA",
+   "traffic": 1500
   },
   {
-   "q": "قمار",
-   "geo": "SA",
-   "traffic": 1000
+   "q": "detroit lions standings",
+   "geo": "CA",
+   "traffic": 1500
   },
   {
-   "q": "david bedingham",
-   "geo": "SA",
-   "traffic": 1000
+   "q": "shoplifting",
+   "geo": "AU",
+   "traffic": 1500
   },
   {
-   "q": "ingolf winter prowin",
-   "geo": "DE",
-   "traffic": 1000
-  },
-  {
-   "q": "krankenhaus",
-   "geo": "DE",
-   "traffic": 1000
-  },
-  {
-   "q": "juri knorr",
-   "geo": "DE",
-   "traffic": 1000
-  },
-  {
-   "q": "kulmbach",
-   "geo": "DE",
+   "q": "శ్రీలక్ష్మి కనకాల",
+   "geo": "IN",
    "traffic": 1000
   }
  ],
  "categories": [
   {
    "category": "Creator",
-   "score": 20950
+   "score": 6950
   },
   {
-   "category": "E-commerce",
-   "score": 5000
-  },
-  {
-   "category": "Finance",
-   "score": 5000
-  },
-  {
-   "category": "Gaming",
-   "score": 750
+   "category": "Local",
+   "score": 5500
   },
   {
    "category": "Travel",
-   "score": 300
+   "score": 4500
   },
   {
-   "category": "Legal",
-   "score": 200
+   "category": "Gaming",
+   "score": 2250
   },
   {
    "category": "Education",
-   "score": 150
+   "score": 2200
+  },
+  {
+   "category": "Food",
+   "score": 700
+  },
+  {
+   "category": "Finance",
+   "score": 450
+  },
+  {
+   "category": "Green",
+   "score": 100
   }
  ],
  "words": [
   {
-   "word": "movie",
+   "word": "star",
    "category": "Creator",
-   "score": 20600
+   "score": 6600
   },
   {
-   "word": "vend",
-   "category": "E-commerce",
-   "score": 5000
+   "word": "trek",
+   "category": "Travel",
+   "score": 4500
   },
   {
-   "word": "bank",
-   "category": "Finance",
-   "score": 5000
+   "word": "weather",
+   "category": "Local",
+   "score": 3200
   },
   {
-   "word": "king",
+   "word": "main",
+   "category": "Local",
+   "score": 2000
+  },
+  {
+   "word": "academy",
+   "category": "Education",
+   "score": 2000
+  },
+  {
+   "word": "game",
+   "category": "Gaming",
+   "score": 1500
+  },
+  {
+   "word": "league",
    "category": "Gaming",
    "score": 750
   },
   {
-   "word": "road",
-   "category": "Travel",
+   "word": "nugget",
+   "category": "Food",
+   "score": 700
+  },
+  {
+   "word": "city",
+   "category": "Local",
    "score": 300
   },
   {
-   "word": "court",
-   "category": "Legal",
-   "score": 200
-  },
-  {
-   "word": "studio",
+   "word": "movie",
    "category": "Creator",
    "score": 200
   },
   {
-   "word": "bright",
+   "word": "gold",
+   "category": "Finance",
+   "score": 200
+  },
+  {
+   "word": "school",
    "category": "Education",
+   "score": 200
+  },
+  {
+   "word": "show",
+   "category": "Creator",
    "score": 150
   },
   {
-   "word": "star",
-   "category": "Creator",
+   "word": "finance",
+   "category": "Finance",
    "score": 150
+  },
+  {
+   "word": "fern",
+   "category": "Green",
+   "score": 100
+  },
+  {
+   "word": "money",
+   "category": "Finance",
+   "score": 100
   }
  ]
 }
