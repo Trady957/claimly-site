@@ -1,5 +1,5 @@
 {
- "date": "2026-12-29",
+ "date": "2026-12-30",
  "geos": [
   "US",
   "GB",
@@ -19,269 +19,236 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "2027",
-   "geo": "FR",
+   "q": "heizölpreise aktuell",
+   "geo": "DE",
    "traffic": 10000
   },
   {
-   "q": "vent tempête",
-   "geo": "FR",
+   "q": "storm",
+   "geo": "ZA",
    "traffic": 10000
   },
   {
-   "q": "उत्तर प्रदेश",
-   "geo": "IN",
-   "traffic": 5000
+   "q": "陸上自衛隊 死亡事故",
+   "geo": "JP",
+   "traffic": 10000
   },
   {
-   "q": "new covid variant pj 2.1",
-   "geo": "IN",
-   "traffic": 5000
-  },
-  {
-   "q": "اليَمَن",
-   "geo": "SA",
-   "traffic": 5000
-  },
-  {
-   "q": "prisonnier",
+   "q": "panne de courant",
    "geo": "FR",
    "traffic": 5000
   },
   {
-   "q": "ihh healthcare digital platforms breach",
+   "q": "association of banks singapore cybersecurity",
    "geo": "SG",
    "traffic": 5000
   },
   {
-   "q": "鈴木京香",
+   "q": "bank account",
+   "geo": "NG",
+   "traffic": 5000
+  },
+  {
+   "q": "g1",
+   "geo": "BR",
+   "traffic": 5000
+  },
+  {
+   "q": "agressão",
+   "geo": "BR",
+   "traffic": 5000
+  },
+  {
+   "q": "明石家さんま",
    "geo": "JP",
    "traffic": 5000
   },
   {
-   "q": "lake tahoe weather",
-   "geo": "US",
-   "traffic": 3000
-  },
-  {
-   "q": "spike in heart attacks",
-   "geo": "GB",
-   "traffic": 3000
-  },
-  {
-   "q": "2026 small boat crossings drop",
-   "geo": "GB",
-   "traffic": 3000
-  },
-  {
-   "q": "julián quiñones",
-   "geo": "CA",
-   "traffic": 3000
-  },
-  {
-   "q": "star trek actress dies",
+   "q": "january 1 centrelink rate hikes",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "harry brook",
-   "geo": "IN",
-   "traffic": 2000
-  },
-  {
-   "q": "kagiso rabada",
-   "geo": "IN",
-   "traffic": 2000
-  },
-  {
-   "q": "jee main",
-   "geo": "IN",
-   "traffic": 2000
-  },
-  {
-   "q": "محمد البرادعي",
+   "q": "ناقلة نفط",
    "geo": "SA",
    "traffic": 2000
   },
   {
-   "q": "syrien",
+   "q": "carlo masala",
    "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "air france",
-   "geo": "FR",
+   "q": "nigeria debt reduction 2027 tinubu",
+   "geo": "NG",
    "traffic": 2000
   },
   {
-   "q": "saison 1 de star academy",
-   "geo": "FR",
+   "q": "三山ひろし",
+   "geo": "JP",
    "traffic": 2000
   },
   {
-   "q": "nicole seah",
+   "q": "bomb disposal",
    "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "andy lau jj lin connection",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "zahid hamidi removed deputy pm",
-   "geo": "SG",
-   "traffic": 2000
-  },
-  {
-   "q": "dane paterson",
-   "geo": "ZA",
-   "traffic": 2000
-  },
-  {
-   "q": "star trek actress dies",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "roma",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "actor sues rockstar games",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "detroit lions standings",
-   "geo": "CA",
-   "traffic": 1500
-  },
-  {
-   "q": "shoplifting",
-   "geo": "AU",
-   "traffic": 1500
-  },
-  {
-   "q": "శ్రీలక్ష్మి కనకాల",
-   "geo": "IN",
    "traffic": 1000
+  },
+  {
+   "q": "benjamin netanyahu",
+   "geo": "NG",
+   "traffic": 1000
+  },
+  {
+   "q": "economic and financial crimes commission",
+   "geo": "NG",
+   "traffic": 1000
+  },
+  {
+   "q": "kagiso rabada bowling vs england",
+   "geo": "ZA",
+   "traffic": 1000
+  },
+  {
+   "q": "linha 7 rubi agora",
+   "geo": "BR",
+   "traffic": 1000
+  },
+  {
+   "q": "さんま",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "紅白出場歌手",
+   "geo": "JP",
+   "traffic": 1000
+  },
+  {
+   "q": "man utd striker transfer news",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "joe shorrocks",
+   "geo": "GB",
+   "traffic": 750
+  },
+  {
+   "q": "philly",
+   "geo": "CA",
+   "traffic": 750
+  },
+  {
+   "q": "aaron taylor johnson",
+   "geo": "CA",
+   "traffic": 750
+  },
+  {
+   "q": "mongolian buddhist leader",
+   "geo": "AU",
+   "traffic": 750
+  },
+  {
+   "q": "dina eastwood",
+   "geo": "AU",
+   "traffic": 750
+  },
+  {
+   "q": "gold coast weather",
+   "geo": "AU",
+   "traffic": 750
+  },
+  {
+   "q": "primetime",
+   "geo": "AU",
+   "traffic": 750
+  },
+  {
+   "q": "princess kate",
+   "geo": "US",
+   "traffic": 600
   }
  ],
  "categories": [
   {
-   "category": "Creator",
-   "score": 6950
-  },
-  {
-   "category": "Local",
-   "score": 5500
+   "category": "Finance",
+   "score": 11550
   },
   {
    "category": "Travel",
-   "score": 4500
+   "score": 1550
+  },
+  {
+   "category": "Local",
+   "score": 750
   },
   {
    "category": "Gaming",
-   "score": 2250
-  },
-  {
-   "category": "Education",
-   "score": 2200
-  },
-  {
-   "category": "Food",
    "score": 700
   },
   {
-   "category": "Finance",
-   "score": 450
+   "category": "AI",
+   "score": 500
   },
   {
-   "category": "Green",
+   "category": "Food",
    "score": 100
   }
  ],
  "words": [
   {
-   "word": "star",
-   "category": "Creator",
-   "score": 6600
+   "word": "bank",
+   "category": "Finance",
+   "score": 10300
   },
   {
-   "word": "trek",
+   "word": "holiday",
    "category": "Travel",
-   "score": 4500
-  },
-  {
-   "word": "weather",
-   "category": "Local",
-   "score": 3200
-  },
-  {
-   "word": "main",
-   "category": "Local",
-   "score": 2000
-  },
-  {
-   "word": "academy",
-   "category": "Education",
-   "score": 2000
-  },
-  {
-   "word": "game",
-   "category": "Gaming",
-   "score": 1500
-  },
-  {
-   "word": "league",
-   "category": "Gaming",
-   "score": 750
-  },
-  {
-   "word": "nugget",
-   "category": "Food",
-   "score": 700
-  },
-  {
-   "word": "city",
-   "category": "Local",
-   "score": 300
-  },
-  {
-   "word": "movie",
-   "category": "Creator",
-   "score": 200
+   "score": 800
   },
   {
    "word": "gold",
    "category": "Finance",
+   "score": 750
+  },
+  {
+   "word": "coast",
+   "category": "Travel",
+   "score": 750
+  },
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 750
+  },
+  {
+   "word": "rocket",
+   "category": "AI",
+   "score": 500
+  },
+  {
+   "word": "fiscal",
+   "category": "Finance",
+   "score": 500
+  },
+  {
+   "word": "game",
+   "category": "Gaming",
+   "score": 300
+  },
+  {
+   "word": "league",
+   "category": "Gaming",
    "score": 200
   },
   {
-   "word": "school",
-   "category": "Education",
+   "word": "king",
+   "category": "Gaming",
    "score": 200
   },
   {
-   "word": "show",
-   "category": "Creator",
-   "score": 150
-  },
-  {
-   "word": "finance",
-   "category": "Finance",
-   "score": 150
-  },
-  {
-   "word": "fern",
-   "category": "Green",
-   "score": 100
-  },
-  {
-   "word": "money",
-   "category": "Finance",
+   "word": "food",
+   "category": "Food",
    "score": 100
   }
  ]
