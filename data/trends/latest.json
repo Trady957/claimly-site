@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "geos": [
   "US",
   "GB",
@@ -19,221 +19,242 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "heizölpreise aktuell",
-   "geo": "DE",
-   "traffic": 10000
-  },
-  {
-   "q": "storm",
+   "q": "aston villa vs liverpool f.c.",
    "geo": "ZA",
-   "traffic": 10000
+   "traffic": 20000
   },
   {
-   "q": "陸上自衛隊 死亡事故",
-   "geo": "JP",
-   "traffic": 10000
-  },
-  {
-   "q": "panne de courant",
-   "geo": "FR",
+   "q": "رايات",
+   "geo": "SA",
    "traffic": 5000
   },
   {
-   "q": "association of banks singapore cybersecurity",
+   "q": "activesg",
    "geo": "SG",
    "traffic": 5000
   },
   {
-   "q": "bank account",
-   "geo": "NG",
-   "traffic": 5000
-  },
-  {
-   "q": "g1",
-   "geo": "BR",
-   "traffic": 5000
-  },
-  {
-   "q": "agressão",
-   "geo": "BR",
-   "traffic": 5000
-  },
-  {
-   "q": "明石家さんま",
-   "geo": "JP",
-   "traffic": 5000
-  },
-  {
-   "q": "january 1 centrelink rate hikes",
-   "geo": "AU",
+   "q": "veille du jour de l'an",
+   "geo": "CA",
    "traffic": 3000
   },
   {
-   "q": "ناقلة نفط",
+   "q": "വി ഡി സതീശന്",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "القضارف",
    "geo": "SA",
    "traffic": 2000
   },
   {
-   "q": "carlo masala",
+   "q": "trump",
    "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "nigeria debt reduction 2027 tinubu",
+   "q": "jordan bardella",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "cristiano ronaldo",
    "geo": "NG",
    "traffic": 2000
   },
   {
-   "q": "三山ひろし",
+   "q": "太川陽介",
    "geo": "JP",
    "traffic": 2000
   },
   {
-   "q": "bomb disposal",
+   "q": "三山凌輝",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "hms glasgow",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "toronto maple leafs vs los angeles kings",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "brandin podziemski",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "tv guide",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "abc iview",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "mark chapman",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "पाकिस्तान",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "البنك الاهلي",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "سلمان بن عبد العزيز آل سعود",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "البحرين",
+   "geo": "SA",
+   "traffic": 1000
+  },
+  {
+   "q": "türkei",
+   "geo": "DE",
+   "traffic": 1000
+  },
+  {
+   "q": "cdc voucher",
    "geo": "SG",
    "traffic": 1000
   },
   {
-   "q": "benjamin netanyahu",
+   "q": "warriors vs rockets",
    "geo": "NG",
    "traffic": 1000
   },
   {
-   "q": "economic and financial crimes commission",
-   "geo": "NG",
-   "traffic": 1000
-  },
-  {
-   "q": "kagiso rabada bowling vs england",
-   "geo": "ZA",
-   "traffic": 1000
-  },
-  {
-   "q": "linha 7 rubi agora",
-   "geo": "BR",
-   "traffic": 1000
-  },
-  {
-   "q": "さんま",
+   "q": "不二家",
    "geo": "JP",
    "traffic": 1000
   },
   {
-   "q": "紅白出場歌手",
+   "q": "ufc 日本大会",
    "geo": "JP",
    "traffic": 1000
   },
   {
-   "q": "man utd striker transfer news",
-   "geo": "GB",
-   "traffic": 750
+   "q": "太田裕美",
+   "geo": "JP",
+   "traffic": 1000
   },
   {
-   "q": "joe shorrocks",
-   "geo": "GB",
-   "traffic": 750
-  },
-  {
-   "q": "philly",
-   "geo": "CA",
-   "traffic": 750
-  },
-  {
-   "q": "aaron taylor johnson",
-   "geo": "CA",
-   "traffic": 750
-  },
-  {
-   "q": "mongolian buddhist leader",
+   "q": "abc",
    "geo": "AU",
    "traffic": 750
   },
   {
-   "q": "dina eastwood",
+   "q": "matthew spoors",
    "geo": "AU",
    "traffic": 750
   },
   {
-   "q": "gold coast weather",
+   "q": "kiribati",
    "geo": "AU",
    "traffic": 750
-  },
-  {
-   "q": "primetime",
-   "geo": "AU",
-   "traffic": 750
-  },
-  {
-   "q": "princess kate",
-   "geo": "US",
-   "traffic": 600
   }
  ],
  "categories": [
   {
-   "category": "Finance",
-   "score": 11550
-  },
-  {
-   "category": "Travel",
-   "score": 1550
-  },
-  {
-   "category": "Local",
-   "score": 750
+   "category": "Green",
+   "score": 1700
   },
   {
    "category": "Gaming",
-   "score": 700
+   "score": 1700
   },
   {
    "category": "AI",
+   "score": 1500
+  },
+  {
+   "category": "Local",
+   "score": 1250
+  },
+  {
+   "category": "Travel",
+   "score": 900
+  },
+  {
+   "category": "Education",
+   "score": 600
+  },
+  {
+   "category": "Creator",
    "score": 500
   },
   {
-   "category": "Food",
-   "score": 100
+   "category": "Finance",
+   "score": 400
+  },
+  {
+   "category": "E-commerce",
+   "score": 200
+  },
+  {
+   "category": "SaaS",
+   "score": 200
   }
  ],
  "words": [
   {
-   "word": "bank",
-   "category": "Finance",
-   "score": 10300
+   "word": "rocket",
+   "category": "AI",
+   "score": 1500
   },
   {
-   "word": "holiday",
-   "category": "Travel",
-   "score": 800
+   "word": "leaf",
+   "category": "Green",
+   "score": 1500
   },
   {
-   "word": "gold",
-   "category": "Finance",
-   "score": 750
+   "word": "king",
+   "category": "Gaming",
+   "score": 1500
   },
   {
    "word": "coast",
    "category": "Travel",
-   "score": 750
+   "score": 600
+  },
+  {
+   "word": "lens",
+   "category": "Creator",
+   "score": 500
+  },
+  {
+   "word": "city",
+   "category": "Local",
+   "score": 500
   },
   {
    "word": "weather",
    "category": "Local",
-   "score": 750
+   "score": 450
   },
   {
-   "word": "rocket",
-   "category": "AI",
-   "score": 500
-  },
-  {
-   "word": "fiscal",
+   "word": "bank",
    "category": "Finance",
-   "score": 500
+   "score": 300
   },
   {
-   "word": "game",
-   "category": "Gaming",
+   "word": "holiday",
+   "category": "Travel",
    "score": 300
   },
   {
@@ -242,13 +263,33 @@
    "score": 200
   },
   {
-   "word": "king",
-   "category": "Gaming",
+   "word": "sun",
+   "category": "Green",
    "score": 200
   },
   {
-   "word": "food",
-   "category": "Food",
+   "word": "price",
+   "category": "E-commerce",
+   "score": 200
+  },
+  {
+   "word": "near",
+   "category": "Local",
+   "score": 200
+  },
+  {
+   "word": "team",
+   "category": "SaaS",
+   "score": 200
+  },
+  {
+   "word": "trade",
+   "category": "Finance",
+   "score": 100
+  },
+  {
+   "word": "street",
+   "category": "Local",
    "score": 100
   }
  ]
