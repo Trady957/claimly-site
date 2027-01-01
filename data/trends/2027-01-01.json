@@ -1,0 +1,277 @@
+{
+ "date": "2027-01-01",
+ "geos": [
+  "US",
+  "GB",
+  "IN",
+  "AE",
+  "SA",
+  "CA",
+  "AU",
+  "DE",
+  "FR",
+  "SG",
+  "NG",
+  "ZA",
+  "BR",
+  "JP"
+ ],
+ "failed": [],
+ "top_searches": [
+  {
+   "q": "world juniors hockey canada vs czechia",
+   "geo": "CA",
+   "traffic": 75000
+  },
+  {
+   "q": "2027 countdown timer",
+   "geo": "CA",
+   "traffic": 15000
+  },
+  {
+   "q": "എം വി നികേഷ് കുമാര്",
+   "geo": "IN",
+   "traffic": 10000
+  },
+  {
+   "q": "icici bank holidays 2027",
+   "geo": "IN",
+   "traffic": 10000
+  },
+  {
+   "q": "n50000 relief grant eligibility",
+   "geo": "NG",
+   "traffic": 10000
+  },
+  {
+   "q": "misuzulu first wife",
+   "geo": "ZA",
+   "traffic": 10000
+  },
+  {
+   "q": "benni mccarthy",
+   "geo": "ZA",
+   "traffic": 10000
+  },
+  {
+   "q": "郵便",
+   "geo": "JP",
+   "traffic": 10000
+  },
+  {
+   "q": "uae january 2027 petrol prices",
+   "geo": "AE",
+   "traffic": 5000
+  },
+  {
+   "q": "playstation plus spiele",
+   "geo": "DE",
+   "traffic": 5000
+  },
+  {
+   "q": "malaysia digital arrival card rollout",
+   "geo": "SG",
+   "traffic": 5000
+  },
+  {
+   "q": "mtn group",
+   "geo": "NG",
+   "traffic": 5000
+  },
+  {
+   "q": "adviser",
+   "geo": "ZA",
+   "traffic": 5000
+  },
+  {
+   "q": "jessie earl rotten tomatoes",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "jr ntr dragon poster",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "hyderabad",
+   "geo": "IN",
+   "traffic": 2000
+  },
+  {
+   "q": "غبار",
+   "geo": "SA",
+   "traffic": 2000
+  },
+  {
+   "q": "singapore pools",
+   "geo": "SG",
+   "traffic": 2000
+  },
+  {
+   "q": "transfer news",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "gabriel suswam",
+   "geo": "NG",
+   "traffic": 2000
+  },
+  {
+   "q": "salário mínimo",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "uber",
+   "geo": "BR",
+   "traffic": 2000
+  },
+  {
+   "q": "福士蒼汰",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "柳楽優弥",
+   "geo": "JP",
+   "traffic": 2000
+  },
+  {
+   "q": "seth mclaughlin saints",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "gta 6 online release date",
+   "geo": "US",
+   "traffic": 1500
+  },
+  {
+   "q": "levenshulme waterfall",
+   "geo": "GB",
+   "traffic": 1500
+  },
+  {
+   "q": "grace hayden",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "பார்டர் கவாஸ்கர் டிராபி",
+   "geo": "IN",
+   "traffic": 1000
+  },
+  {
+   "q": "sydney sixers vs melbourne renegades standings",
+   "geo": "AE",
+   "traffic": 1000
+  }
+ ],
+ "categories": [
+  {
+   "category": "Finance",
+   "score": 10100
+  },
+  {
+   "category": "Travel",
+   "score": 10000
+  },
+  {
+   "category": "E-commerce",
+   "score": 6500
+  },
+  {
+   "category": "Local",
+   "score": 1050
+  },
+  {
+   "category": "Green",
+   "score": 750
+  },
+  {
+   "category": "Gaming",
+   "score": 450
+  },
+  {
+   "category": "Real estate",
+   "score": 400
+  },
+  {
+   "category": "AI",
+   "score": 200
+  },
+  {
+   "category": "Creator",
+   "score": 150
+  }
+ ],
+ "words": [
+  {
+   "word": "bank",
+   "category": "Finance",
+   "score": 10000
+  },
+  {
+   "word": "holiday",
+   "category": "Travel",
+   "score": 10000
+  },
+  {
+   "word": "price",
+   "category": "E-commerce",
+   "score": 5000
+  },
+  {
+   "word": "green",
+   "category": "Green",
+   "score": 750
+  },
+  {
+   "word": "weather",
+   "category": "Local",
+   "score": 750
+  },
+  {
+   "word": "league",
+   "category": "Gaming",
+   "score": 300
+  },
+  {
+   "word": "village",
+   "category": "Local",
+   "score": 200
+  },
+  {
+   "word": "estate",
+   "category": "Real estate",
+   "score": 200
+  },
+  {
+   "word": "agent",
+   "category": "AI",
+   "score": 200
+  },
+  {
+   "word": "cup",
+   "category": "Gaming",
+   "score": 150
+  },
+  {
+   "word": "movie",
+   "category": "Creator",
+   "score": 150
+  },
+  {
+   "word": "gold",
+   "category": "Finance",
+   "score": 100
+  },
+  {
+   "word": "metro",
+   "category": "Local",
+   "score": 100
+  }
+ ]
+}

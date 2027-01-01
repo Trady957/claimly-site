@@ -1,0 +1,33 @@
+{
+ "date": "2027-01-01",
+ "category": "Local",
+ "title": "Names for your local business",
+ "image_url": "https://claimly.ae/social/daily/2027-01-01.jpg",
+ "names": [
+  {
+   "domain": "nearova.co",
+   "price": 20,
+   "was": 40
+  },
+  {
+   "domain": "nearowl.co",
+   "price": 22,
+   "was": 45
+  },
+  {
+   "domain": "blocknear.com",
+   "price": 15,
+   "was": 25
+  },
+  {
+   "domain": "routesmart.co",
+   "price": 20,
+   "was": 39
+  },
+  {
+   "domain": "neighborowl.com",
+   "price": 15,
+   "was": 25
+  }
+ ]
+}
