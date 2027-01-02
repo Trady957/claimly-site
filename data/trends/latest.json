@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "geos": [
   "US",
   "GB",
@@ -19,258 +19,225 @@
  "failed": [],
  "top_searches": [
   {
-   "q": "world juniors hockey canada vs czechia",
-   "geo": "CA",
-   "traffic": 75000
+   "q": "u.s. travel advisory uae",
+   "geo": "AE",
+   "traffic": 100000
   },
   {
-   "q": "2027 countdown timer",
+   "q": "jetblue plane crash fort lauderdale",
    "geo": "CA",
    "traffic": 15000
   },
   {
-   "q": "എം വി നികേഷ് കുമാര്",
-   "geo": "IN",
+   "q": "january 2027 social grant payouts",
+   "geo": "ZA",
    "traffic": 10000
   },
   {
-   "q": "icici bank holidays 2027",
-   "geo": "IN",
+   "q": "tempo são paulo",
+   "geo": "BR",
    "traffic": 10000
   },
   {
-   "q": "n50000 relief grant eligibility",
+   "q": "paul george",
+   "geo": "CA",
+   "traffic": 7500
+  },
+  {
+   "q": "sydney thunder vs perth scorchers match scorecard",
+   "geo": "IN",
+   "traffic": 5000
+  },
+  {
+   "q": "الخطوط الجوية العربية السعودية",
+   "geo": "SA",
+   "traffic": 5000
+  },
+  {
+   "q": "brighton vs man united",
    "geo": "NG",
-   "traffic": 10000
+   "traffic": 5000
   },
   {
-   "q": "misuzulu first wife",
-   "geo": "ZA",
-   "traffic": 10000
-  },
-  {
-   "q": "benni mccarthy",
-   "geo": "ZA",
-   "traffic": 10000
-  },
-  {
-   "q": "郵便",
+   "q": "小栗忠順",
    "geo": "JP",
-   "traffic": 10000
-  },
-  {
-   "q": "uae january 2027 petrol prices",
-   "geo": "AE",
    "traffic": 5000
   },
   {
-   "q": "playstation plus spiele",
-   "geo": "DE",
-   "traffic": 5000
+   "q": "van gogh starry night painting",
+   "geo": "CA",
+   "traffic": 3000
   },
   {
-   "q": "malaysia digital arrival card rollout",
-   "geo": "SG",
-   "traffic": 5000
+   "q": "samsung galaxy s27 ultra",
+   "geo": "CA",
+   "traffic": 3000
   },
   {
-   "q": "mtn group",
-   "geo": "NG",
-   "traffic": 5000
+   "q": "nikita kucherov hockey",
+   "geo": "CA",
+   "traffic": 3000
   },
   {
-   "q": "adviser",
-   "geo": "ZA",
-   "traffic": 5000
-  },
-  {
-   "q": "jessie earl rotten tomatoes",
+   "q": "qatar airways news",
    "geo": "AU",
    "traffic": 3000
   },
   {
-   "q": "jr ntr dragon poster",
-   "geo": "IN",
+   "q": "sydney fc vs brisbane roar",
+   "geo": "AU",
+   "traffic": 3000
+  },
+  {
+   "q": "оаэ новости",
+   "geo": "AE",
    "traffic": 2000
   },
   {
-   "q": "hyderabad",
-   "geo": "IN",
+   "q": "إصابة",
+   "geo": "AE",
    "traffic": 2000
   },
   {
-   "q": "غبار",
-   "geo": "SA",
+   "q": "horst lichter überfall",
+   "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "singapore pools",
-   "geo": "SG",
+   "q": "fc schalke 04",
+   "geo": "DE",
    "traffic": 2000
   },
   {
-   "q": "transfer news",
+   "q": "harry kane",
+   "geo": "DE",
+   "traffic": 2000
+  },
+  {
+   "q": "payfip",
+   "geo": "FR",
+   "traffic": 2000
+  },
+  {
+   "q": "jimoh ibrahim un envoy recall",
    "geo": "NG",
    "traffic": 2000
   },
   {
-   "q": "gabriel suswam",
+   "q": "amina j. mohammed",
    "geo": "NG",
    "traffic": 2000
   },
   {
-   "q": "salário mínimo",
-   "geo": "BR",
+   "q": "bank account hackers south africa",
+   "geo": "ZA",
    "traffic": 2000
   },
   {
-   "q": "uber",
-   "geo": "BR",
-   "traffic": 2000
-  },
-  {
-   "q": "福士蒼汰",
-   "geo": "JP",
-   "traffic": 2000
-  },
-  {
-   "q": "柳楽優弥",
-   "geo": "JP",
-   "traffic": 2000
-  },
-  {
-   "q": "seth mclaughlin saints",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "gta 6 online release date",
-   "geo": "US",
-   "traffic": 1500
-  },
-  {
-   "q": "levenshulme waterfall",
+   "q": "fans angry over postponed match",
    "geo": "GB",
    "traffic": 1500
   },
   {
-   "q": "grace hayden",
+   "q": "otf jam",
+   "geo": "CA",
+   "traffic": 1500
+  },
+  {
+   "q": "saturday lotto",
    "geo": "AU",
    "traffic": 1500
   },
   {
-   "q": "பார்டர் கவாஸ்கர் டிராபி",
+   "q": "tsitsipas",
+   "geo": "AU",
+   "traffic": 1500
+  },
+  {
+   "q": "mahli beardman",
    "geo": "IN",
    "traffic": 1000
   },
   {
-   "q": "sydney sixers vs melbourne renegades standings",
+   "q": "pakistan cricket saim ayub",
+   "geo": "AE",
+   "traffic": 1000
+  },
+  {
+   "q": "صاروخ",
    "geo": "AE",
    "traffic": 1000
   }
  ],
  "categories": [
   {
-   "category": "Finance",
-   "score": 10100
-  },
-  {
    "category": "Travel",
-   "score": 10000
+   "score": 100500
   },
   {
-   "category": "E-commerce",
-   "score": 6500
+   "category": "Finance",
+   "score": 2400
   },
   {
    "category": "Local",
-   "score": 1050
-  },
-  {
-   "category": "Green",
    "score": 750
   },
   {
-   "category": "Gaming",
-   "score": 450
+   "category": "E-commerce",
+   "score": 300
   },
   {
-   "category": "Real estate",
-   "score": 400
-  },
-  {
-   "category": "AI",
+   "category": "Education",
    "score": 200
   },
   {
-   "category": "Creator",
+   "category": "SaaS",
+   "score": 150
+  },
+  {
+   "category": "Health",
    "score": 150
   }
  ],
  "words": [
   {
+   "word": "travel",
+   "category": "Travel",
+   "score": 100500
+  },
+  {
    "word": "bank",
    "category": "Finance",
-   "score": 10000
+   "score": 2000
   },
   {
-   "word": "holiday",
-   "category": "Travel",
-   "score": 10000
-  },
-  {
-   "word": "price",
-   "category": "E-commerce",
-   "score": 5000
-  },
-  {
-   "word": "green",
-   "category": "Green",
-   "score": 750
-  },
-  {
-   "word": "weather",
+   "word": "town",
    "category": "Local",
    "score": 750
-  },
-  {
-   "word": "league",
-   "category": "Gaming",
-   "score": 300
-  },
-  {
-   "word": "village",
-   "category": "Local",
-   "score": 200
-  },
-  {
-   "word": "estate",
-   "category": "Real estate",
-   "score": 200
-  },
-  {
-   "word": "agent",
-   "category": "AI",
-   "score": 200
-  },
-  {
-   "word": "cup",
-   "category": "Gaming",
-   "score": 150
-  },
-  {
-   "word": "movie",
-   "category": "Creator",
-   "score": 150
   },
   {
    "word": "gold",
    "category": "Finance",
-   "score": 100
+   "score": 300
   },
   {
-   "word": "metro",
-   "category": "Local",
+   "word": "price",
+   "category": "E-commerce",
+   "score": 300
+  },
+  {
+   "word": "team",
+   "category": "SaaS",
+   "score": 150
+  },
+  {
+   "word": "padel",
+   "category": "Health",
+   "score": 150
+  },
+  {
+   "word": "wage",
+   "category": "Finance",
    "score": 100
   }
  ]
